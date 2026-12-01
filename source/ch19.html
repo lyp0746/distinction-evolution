@@ -144,19 +144,17 @@
 
 <p>这套协议对随机几何图、渗流团簇、真实网络都适用；只要第 1 步能给出可算谱。<b>协议的价值在于：它把“推向连续”从一句主张变成五步操作。</b></p>
 
-<h2 class="chapter">第19章　连续的谱：Weyl 密度与没有 λ<sub>n</sub> 的世界</h2>
-
 <div class="box box-takeaway"><p><b>本章主张。</b>紧流形上没有“最大的那个特征值”，因此第 16—19 章的“两个临界点”结构不能整体搬过去。取而代之的是<b>密度</b>：由 Weyl 律，耦合强度 <span class="s">β</span> 下已解锁的模式数按 <span class="s">(β/α)<sup>d/2</sup></span> 增长（定理 20.1）。另一个可搬过去的是恒等式 <span class="s">κ=½Var(λ)</span>（命题 20.1），因为它是纯代数的。</p></div>
 
 <p class="lead" data-story="1">调音师在给一面大鼓调音。有人问：“最高那个音是多少？”他敲了敲鼓面：<b>“没有最高。你敲得越急，出来的音越高，而且越来越高。”</b></p>
 
-<h3 id="sec19-11">19.11　导论：为什么连续侧要换对象</h3>
+<h3 id="sec19-10">19.10　连续的谱：为什么连续侧要换对象</h3>
 
 <p>第 19 章的定理 19.1 已经说明：连续侧 <span class="s">μ<sub>max</sub>=∞</span>，所以 <span class="s">β<sub>1</sub>=0</span>。这不是缺陷，而是压缩的代价：有限图有“最后一个模式”，连续流形没有。要继续在连续侧工作，必须换一个对象——从“两个端点”换成“计数函数”。</p>
 
 
 
-<p><b></p><h3 id="sec19-12">19.12　Weyl 定律与解锁密度</h3>
+<p><b></p><h3 id="sec19-11">19.11　Weyl 定律与解锁密度</h3>
 
 <p><b>定理 20.1（Weyl，1911）。</b>设 <span class="s">M</span> 是 <span class="s">d</span> 维紧黎曼流形，<span class="s">N(Λ)=#{k: μ<sub>k</sub>≤Λ}</span>，则
 <div class="eq"><span class="body"><math display="block"><mi>N</mi><mo>(</mo><mi>Λ</mi><mo>)</mo><mo>~</mo><msub><mi>ω</mi><mi>d</mi></msub><mo>·</mo><mi mathvariant="normal">vol</mi><mo>(</mo><mi>M</mi><mo>)</mo><mo>/</mo><mo>(</mo><mn>2</mn><mi>π</mi><msup><mo>)</mo><mi>d</mi></msup><mo>·</mo><msup><mi>Λ</mi><mi>d</mi><mo>/</mo><mn>2</mn></msup><mo>(</mo><mi>Λ</mi><mo>→</mo><mo>∞</mo><mo>)</mo></math></span><span class="num">(20.1)</span></div>
@@ -174,7 +172,7 @@
 </table>
 <div class="cap"><b>表 19.2　解锁计数的三层对照</b>　网格计数与格点精确计数在 <span class="s">Λ≤320</span> 完全一致（边界效应之前）；计数从上方逼近 Weyl 主项：超出量按 <span class="s">O(√Λ)</span> 缩小（周长项），符号为正——图拉普拉斯对应 Neumann 边界。</div>
 
-<h3 id="sec19-13">19.13　热核与 κ 恒等式</h3>
+<h3 id="sec19-12">19.12　热核与 κ 恒等式</h3>
 
 <p><b>命题 20.1（谱方差恒等式）。</b>令 <span class="s">Z(t)=Σ<sub>k</sub>e<sup>−tλ<sub>k</sub></sup></span>，定义 <span class="s">κ := ½·(d²/dt²)log Z(t)|<sub>t=0</sub></span>。则
 <div class="eq"><span class="body"><math display="block"><mi>κ</mi><mo>=</mo><mi>½</mi><mi mathvariant="normal">Var</mi><mo>(</mo><mi>λ</mi><mo>)</mo><mo>=</mo><mi>½</mi><mo>[</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mi>²</mi><mo>−</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mo>)</mo><mi>²</mi><mo>]</mo></math></span><span class="num">(20.2)</span></div></p>
@@ -183,13 +181,13 @@
 
 <p>证明只用了求导，因此它对任何有限谱成立——图、矩阵、超有限近似都行。数值核对：<span class="s">C<sub>10</sub></span> 的谱方差为 2，<span class="s">κ=1.000</span>；<span class="s">10×10</span> 网格方差 3.92，<span class="s">κ=0.980</span>（每边误差来自有限差分 <span class="s">10<sup>−3</sup></span>）。这条恒等式是全书中“用形式的一个数刻画全局”的最干净例子，也是唯一一条既能离散又能连续的。</p>
 
-<h3 id="sec19-14">19.14　同谱流形：连续侧的同构盲区</h3>
+<h3 id="sec19-13">19.13　同谱流形：连续侧的同构盲区</h3>
 
 <p>第 18.7 节给了图的反例：同谱不同构。连续侧有对应的现象：Sunada（1985）用群论构造出成对的<b>等谱但不等距</b>的紧流形——它们的 Laplace 谱完全相同（连重数都一样），但互不等距。这意味着“听见鼓的形状”（Kac, 1966）的答案是否定的：谱不能决定几何。</p>
 
 <p>对本语言来说，这条结论的位置很明确：<b>谱是“同调价位”的不变量（第 15 章），不是“同构价位”的判据。</b>任何声称“谱就是结构”的说法，在离散侧有两个 6 顶点图作反例，在连续侧有 Sunada 的构造作反例。</p>
 
-<h3 id="sec19-15">19.15　Weyl 的低阶项与“为什么表 19.2 的比值不是 1”</h3>
+<h3 id="sec19-14">19.14　Weyl 的低阶项与“为什么表 19.2 的比值不是 1”</h3>
 
 <p>Weyl 主项 <span class="s">Λ/(4π)</span> 在 <span class="s">Λ=1280</span> 时给出 102，实测 117。多出的 15 是低阶项：二维区域有 <span class="s">N(Λ)=aΛ+b√Λ+o(√Λ)</span>，<span class="s">a=1/(4π)</span>、<span class="s">b=|∂M|/(4π)=1/π</span>（Neumann 取正号，Dirichlet 取负号）。代进去：<span class="s">Λ=1280</span> 时 <span class="s">102+35.8/π=113.4</span>，实测 117，差 3.6（<span class="s">O(1)</span> 与格点边界约定）；<span class="s">Λ=40</span> 时 <span class="s">3.2+6.3/π=5.2</span>，实测 6。两档都对得上同一组常数。</p>
 
@@ -197,11 +195,11 @@
 
 <p>这条细节的作用是提醒：<b>渐进公式只能在足够大的参数上用。</b>本书引用 Weyl 律（Weyl，1911）时，只用它做一件弱的事——证明谱无上界（于是 <span class="s">μ<sub>max</sub>=∞</span>）。用它估计具体的模式数，就必须给出参数范围与边界条件，否则会像把 <span class="s">Λ/(4π)</span> 当成精确值、又把 Neumann 的 <span class="s">+√Λ/π</span> 漏掉那样出错。</p>
 
-<h3 id="sec19-16">19.16　热核展开、谱 zeta 与 Kac 问题</h3>
+<h3 id="sec19-15">19.15　热核展开、谱 zeta 与 Kac 问题</h3>
 
 <p>连续侧的谱不由“一串数”给出，而由<b>计数函数与热核</b>给出。三件东西是等价的三种说法。</p>
 
-<p><b>热核。</b><span class="s">K(t,x,x) ~ (4πt)<sup>−d/2</sup>Σ<sub>k≥0</sub>a<sub>k</sub>(x)t<sup>k</sup></span>，于是 <span class="s">Tr e<sup>tΔ</sup>=Σe<sup>−tμ<sub>k</sub></sup> ~ (4πt)<sup>−d/2</sup>Σ<sub>k</sub>A<sub>k</sub>t<sup>k</sup></span>，其中 <span class="s">A<sub>0</sub>=vol(M)</span>、<span class="s">A<sub>1</sub>=∫R/6</span>（<span class="s">R</span> 为数量曲率）。<b>Weyl 律就是 <span class="s">A<sub>0</sub></span> 项</b>：<span class="s">N(Λ)~vol·ω<sub>d</sub>(2π)<sup>−d</sup>Λ<sup>d/2</sup></span>。第 19.12 节的密度因此不是“另一个定理”，而是热核展开的最低阶。</p>
+<p><b>热核。</b><span class="s">K(t,x,x) ~ (4πt)<sup>−d/2</sup>Σ<sub>k≥0</sub>a<sub>k</sub>(x)t<sup>k</sup></span>，于是 <span class="s">Tr e<sup>tΔ</sup>=Σe<sup>−tμ<sub>k</sub></sup> ~ (4πt)<sup>−d/2</sup>Σ<sub>k</sub>A<sub>k</sub>t<sup>k</sup></span>，其中 <span class="s">A<sub>0</sub>=vol(M)</span>、<span class="s">A<sub>1</sub>=∫R/6</span>（<span class="s">R</span> 为数量曲率）。<b>Weyl 律就是 <span class="s">A<sub>0</sub></span> 项</b>：<span class="s">N(Λ)~vol·ω<sub>d</sub>(2π)<sup>−d</sup>Λ<sup>d/2</sup></span>。第 19.11 节的密度因此不是“另一个定理”，而是热核展开的最低阶。</p>
 
 <p><b>谱 zeta。</b><span class="s">ζ<sub>Δ</sub>(s)=Σ<sub>μ<sub>k</sub>&gt;0</sub>μ<sub>k</sub><sup>−s</sup></span> 在 <span class="s">s=d/2</span> 处有单极点，留数正比于体积。它与热核互为 Mellin 变换：<b>“体积”这个几何量，在谱侧表现为一个极点的留数。</b>这是本书里“几何 ↔ 谱”最强的一条桥，比 <span class="s">R</span> 强，也比 <span class="s">κ</span> 强——但它只对连续侧成立。</p>
 
@@ -215,7 +213,7 @@
 <div class="cap"><b>图 19.4　热核迹与体积项</b>　双对数下，网格热核迹在 <span class="s">t→0</span> 一端贴近 <span class="s">(4πt)<sup>−1</sup>·面积</span>，这条直线就是 Weyl 律的来源。</div>
 <div class="box"><p><strong>读法：</strong>双对数下，网格热核迹在 <span class="s">t→0</span> 一端贴近 <span class="s">(4πt)<sup>−1</sup>·面积</span>，这条直线就是 Weyl 律的来源。</p></div>
 
-<h3 id="sec19-17">19.17　反例：把有限图的直觉搬到流形上</h3>
+<h3 id="sec19-16">19.16　反例：把有限图的直觉搬到流形上</h3>
 
 <p>三种典型误搬：</p>
 <ul>
@@ -224,7 +222,7 @@
 <li><b>以为 <span class="s">κ</span> 依赖分辨率</b>：<span class="s">κ=½Var(λ)</span> 是代数的，只要谱给定就确定；但谱本身依赖离散化，所以 <span class="s">κ</span> 的数值依赖分辨率——两件事不能混。</li>
 </ul>
 
-<h3 id="sec19-18">19.18　把离散侧的直觉搬回连续侧：一张对照表</h3>
+<h3 id="sec19-17">19.17　把离散侧的直觉搬回连续侧：一张对照表</h3>
 
 <p>第 19 章的核心是“哪些能搬、哪些不能”。把它们列成表，读者可以逐行核对。</p>
 
@@ -238,7 +236,7 @@
 </table>
 <p>五行里三行“不能直接搬”，但这不等于失败：<b>搬不过去的部分正是“缺口”的内容</b>，而搬得过去的两行（<span class="s">κ</span> 与同谱现象）给出了两个跨尺度的稳定事实。</p>
 
-<h3 id="sec19-19">19.19　热核两项展开的数值核对</h3>
+<h3 id="sec19-18">19.18　热核两项展开的数值核对</h3>
 
 <p>把第 19.16 节的两项展开写成可核对的式子：对单位正方形（<span class="s">d=2</span>，面积 1），</p>
 <div class="eq"><span class="body"><math display="block"><mi mathvariant="normal">Tr</mi><msup><mi>e</mi><mi>t</mi><mi>Δ</mi></msup><mo>=</mo><mn>1</mn><mo>/</mo><mo>(</mo><mn>4</mn><mi>π</mi><mi>t</mi><mo>)</mo><mo>+</mo><mo>|</mo><mo>∂</mo><mi>M</mi><mo>|</mo><mo>/</mo><mo>(</mo><mn>8</mn><mi>√</mi><mo>(</mo><mi>π</mi><mi>t</mi><mo>)</mo><mo>)</mo><mo>+</mo><mi>O</mi><mo>(</mo><mn>1</mn><mo>)</mo></math></span><span class="num">(20.3)</span></div>
@@ -250,7 +248,7 @@
 
 
 <div class="box box-expert"><p><strong>【给专家的注】</strong>热核两项展开 1/(4πt)+|∂M|/(8√(πt)) 的符号是正的（Neumann 边界），这与「边界减少面积」的直觉相反。它对应表 19.2 里计数高于主项的那 <span class="s">+√Λ/π</span>。</p></div>
-<h3 id="sec19-20">19.20　谱 zeta 的一个可算例</h3>
+<h3 id="sec19-19">19.19　谱 zeta 的一个可算例</h3>
 
 <p>谱 zeta <span class="s">ζ<sub>Δ</sub>(s)=Σμ<sub>k</sub><sup>−s</sup></span> 在 <span class="s">s=d/2</span> 处有单极点。<b>对图（有限谱）它没有极点，只有有限和</b>——这本身就是离散与连续的一个差别。</p>
 
@@ -267,7 +265,7 @@
 <img class="fig" src="assets/svg/fig-kappa-vs-R.svg" alt="图 19.5　κ 有界、R 无界">
 <div class="cap"><b>图 19.5　κ 有界、R 无界</b>　同一族路图：κ 趋于常数（由 0≤λ≤2Δ 保证有界），R 按 n² 增长。两个谱函数一个存活、一个发散。</div>
 <div class="box"><p><strong>读法：</strong>同一族路图：κ 趋于常数（由 0≤λ≤2Δ 保证有界），R 按 n² 增长。两个谱函数一个存活、一个发散。</p></div>
-<h3 id="sec19-21">19.21　连续的三个“不能问”</h3>
+<h3 id="sec19-20">19.20　连续的三个“不能问”</h3>
 
 <p>连续侧有三件事不能问，问了也没有答案。</p>
 
@@ -279,13 +277,13 @@
 
 <p>三件不能问的事，恰好是离散侧最自然的三件事（最大谱、有限个分支、格距）。<b>所以“把离散的直觉搬到连续”失败的方式，往往不是算错，而是问了一个没有答案的问题。</b></p>
 
-<p>本书的处置是：在连续侧换成“密度 / 计数 / 核”三件可问的事（第 19.12 节）。这条换法不是技巧，而是<b>“对象变了，可问的问题也要变”</b>的直接后果——这也回到第 10 章的语法：阈值与属性，都要随对象重设。</p>
+<p>本书的处置是：在连续侧换成“密度 / 计数 / 核”三件可问的事（第 19.11 节）。这条换法不是技巧，而是<b>“对象变了，可问的问题也要变”</b>的直接后果——这也回到第 10 章的语法：阈值与属性，都要随对象重设。</p>
 
-<h3 id="sec19-22">19.22　2031 情景：当区分被外包给模型</h3>
+<h3 id="sec19-21">19.21　2031 情景：当区分被外包给模型</h3>
 <p><b>情景推演（示意，C 级）。</b>把"划线"这件事交给模型，会同时改变三样东西：线的数量、线的粒度、以及谁对线负责。三条曲线：模型生成区分的成本（指数下降）、人核对区分的成本（线性）、以及"一个区分被采用"所需的共识（近似常数）。</p>
 <p>情景一（区分通胀）：线变得极多且极细，读者拿到的不是结构而是噪声；本书的"三条最小公理"变成筛选器，而不是生成器。情景二（区分标准化）：少数平台把区分固化成默认分类法，线的数量下降、粒度变粗，代价是"看不见的分类"重新出现。情景三（区分即服务）：划线被做成按需调用的接口，用户只拿到结果、不拿到理由——本书最在意的"可复核"被外包掉。</p>
 <p><b>互斥检验。</b>到 2029 年：若主流工具默认给出上百个细分类且无人核对，情景一成立；若跨平台分类法趋同且类目数下降，情景二成立；若用户无法查看"为什么这样分"，情景三成立。三条中任何一条被数据打中，本书关于"区分必须可复核"的主张就要在该场景下加限定。</p>
-<h3 id="sec19-23">19.23　本章小结：推向连续，结论变了性质</h3>
+<h3 id="sec19-22">19.22　本章小结：推向连续，结论变了性质</h3>
 <p>两次极限给出的是同一个教训：把结论从有限对象推向连续，得到的不是"更精确的同一个结论"，而是换了一个结论。网格上 R=(8/π²)n² 是可算的闭式，连续侧第二个门槛消失、R 从常数变成 n²；换到流形，对象本身从"两个端点"换成"密度"，能搬过去的是代数恒等式，搬不过去的是 λn 与两阶段结构。这不是缺陷，是对象变了的直接后果；把它写成"缺陷"或写成"更强"，都是误读。</p>
 <div class="box box-takeaway"><p><b>一句话带走：</b>连续极限不是放大镜，是换地图——比例尺变了，地名也得重起。</p></div>
 
