@@ -226,7 +226,7 @@
       "first": "ch02.html"
     },
     "生成拓扑": {
-      "total": 16,
+      "total": 17,
       "by_chapter": [
         [
           "ch05.html",
@@ -238,7 +238,7 @@
         ],
         [
           "ch07.html",
-          10
+          11
         ],
         [
           "ch08.html",
@@ -362,14 +362,9 @@
       "first": null
     },
     "可证伪": {
-      "total": 1,
-      "by_chapter": [
-        [
-          "ch23.html",
-          1
-        ]
-      ],
-      "first": "ch23.html"
+      "total": 0,
+      "by_chapter": [],
+      "first": null
     },
     "证据等级": {
       "total": 7,
@@ -1422,6 +1417,9 @@
       "ch19.html",
       "ch24.html"
     ],
+    "19.10": [
+      "ch19.html"
+    ],
     "19.11": [
       "ch19.html"
     ],
@@ -1461,9 +1459,6 @@
       "ch19.html"
     ],
     "19.22": [
-      "ch19.html"
-    ],
-    "19.23": [
       "ch19.html"
     ],
     "19.3": [

@@ -18,11 +18,9 @@ BACK = [
     ('参考文献', 'back_references.html', 'apxr'),
     ('术语表', 'back_glossary.html', 'apxg'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
-    ('附录 B\u3000数据与案例', 'appendix_b.html', 'apxB'),
-    ('附录 C\u3000工具与清单', 'appendix_d.html', 'apxC'),
-    ('附录 D\u3000可证伪登记簿（append-only）', 'appendix_e.html', 'apxD'),
-    ('附录 E\u3000定理与命题索引', 'appendix_f.html', 'apxE'),
-    ('附录 F\u3000术语中英对照', 'appendix_f2.html', 'apxF'),
+    ('附录 B\u3000数据与复现', 'appendix_b.html', 'apxB'),
+    ('附录 D\u3000可证伪登记簿', 'appendix_d.html', 'apxD'),
+    ('附录 E\u3000工具与清单', 'appendix_e.html', 'apxE'),
 ]
 
 # 特性开关：默认全关；打开即改变版式，改前先量页数

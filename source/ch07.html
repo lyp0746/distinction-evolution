@@ -1,6 +1,6 @@
 <h2 class="chapter">第7章　生成拓扑：开集、邻域、连通都是推论</h2>
 
-<div class="box box-takeaway"><p><b>本章主张。</b>不预设开集公理，只预设一族区分函数；用“在这些函数下稳定”来定义开集，三条开集公理自动成立（定理 7.1）。代价是分离性：只靠序、不靠度量的区分生成出来的拓扑是 <span class="s">T₀</span>，一般不是 Hausdorff 的（命题 7.3）。</p></div>
+<div class="box box-takeaway"><p><b>本章主张。</b>不预设开集公理，只预设一族区分函数；用“在这些函数下稳定”来定义容许集，再由它们作基生成拓扑，三条开集公理由构造给出（定理 7.1）——其中有限交须补“取基”这一步，不能只靠 (7.1) 一个式子。代价是分离性：只靠序、不靠度量的区分生成出来的拓扑是 <span class="s">T₀</span>，一般不是 Hausdorff 的（命题 7.3）。</p></div>
 
 <p class="lead" data-story="1">城市地图上，一个街区算不算“市中心”，取决于你用哪种口径：离市政厅的距离、写字楼密度、还是夜里的灯光。三种口径给出三个不同的“中心”。<b>没有一个口径是错的，但它们生成的地图不一样。</b></p>
 
@@ -10,7 +10,7 @@
 
 
 
-<p><b></p><h3 id="sec7-2">7.2　生成拓扑：权重、阈值与稳定区</h3>
+<h3 id="sec7-2">7.2　生成拓扑：权重、阈值与稳定区</h3>
 
 <p>最简版本用一个比值。设 <span class="s">w(x)≥0</span> 是一个对象 <span class="s">x</span> 的区分权重，<span class="s">θ&gt;0</span> 是阈值，定义本体论内容 <span class="s">P[x]=w(x)/θ</span>。于是对象空间被分成三块：内部（<span class="s">P&gt;1</span>，稳定可分）、边界（<span class="s">P=1</span>）、外部（<span class="s">P&lt;1</span>）。</p>
 
@@ -26,15 +26,15 @@
 <div class="define"><span class="bt">构造 7.1　由区分族生成的开集</span>
 设 <span class="s">𝓕={f<sub>α</sub>}</span> 是一族区分函数 <span class="s">f<sub>α</sub>: X→ℝ</span>。令
 <div class="eq"><span class="body"><math display="block"><mi>τ</mi><mo>=</mo><mo>{</mo><mi>U</mi><mo>⊆</mo><mi>X</mi><mo>:</mo><mi>∀</mi><mi>x</mi><mo>∈</mo><mi>U</mi><mo>,</mo><mi>∃</mi><mi>α</mi><mo>,</mo><mi>ε</mi><mo>&gt;</mo><mn>0</mn><mo>,</mo><msup><msub><mi>f</mi><mi>α</mi></msub><mo>−</mo><mn>1</mn></msup><mo>(</mo><mo>(</mo><msub><mi>f</mi><mi>α</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>−</mo><mi>ε</mi><mo>,</mo><msub><mi>f</mi><mi>α</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>+</mo><mi>ε</mi><mo>)</mo><mo>)</mo><mo>⊆</mo><mi>U</mi><mo>}</mo></math></span><span class="num">(7.1)</span></div>
-即：<span class="s">U</span> 是开的，当且仅当其中每一点都能被某个 <span class="s">f<sub>α</sub></span> 的“小邻域”整块装进 <span class="s">U</span>。</div>
+即：<span class="s">U</span> 是开的，当且仅当其中每一点都能被某个 <span class="s">f<sub>α</sub></span> 的“小邻域”整块装进 <span class="s">U</span>。满足 (7.1) 的集族记作 <span class="s">τ<sub>0</sub></span>；它是“容许集”，<b>下面要证明它作基生成的拓扑才是拓扑</b>（<span class="s">τ<sub>0</sub></span> 本身一般不对有限交封闭，反例见证明末）。</div>
 
-<p><b>定理 7.1。</b>上面定义的 <span class="s">τ</span> 是 <span class="s">X</span> 上的一个拓扑。</p>
+<p><b>定理 7.1。</b>以 <span class="s">τ<sub>0</sub></span> 作基生成的集族 <span class="s">τ</span>（即 <span class="s">τ<sub>0</sub></span> 的有限交之并）是 <span class="s">X</span> 上的一个拓扑，且是使每个 <span class="s">f<sub>α</sub></span> 连续的最弱拓扑。</p>
 
 <p><b>证明。</b>空集与 <span class="s">X</span>：空集条件真空成立；<span class="s">X</span> 中每点取 <span class="s">ε</span> 任意，<span class="s">f<sub>α</sub><sup>−1</sup>(·)⊆X</span> 恒成立。<br>
 任意并：设 <span class="s">U<sub>i</sub>∈τ</span>，<span class="s">x∈∪U<sub>i</sub></span>，则存在 <span class="s">i</span> 使 <span class="s">x∈U<sub>i</sub></span>，取该 <span class="s">U<sub>i</sub></span> 见证的 <span class="s">α,ε</span>，同一邻域仍落在 <span class="s">U<sub>i</sub>⊆∪U<sub>i</sub></span> 内。<br>
-有限交：设 <span class="s">U,V∈τ</span>，<span class="s">x∈U∩V</span>。取 <span class="s">f<sub>α</sub>,ε<sub>1</sub></span> 见证 <span class="s">U</span>，<span class="s">g<sub>β</sub>,ε<sub>2</sub></span> 见证 <span class="s">V</span>。两个开区间的交仍是开区间，故存在 <span class="s">δ&gt;0</span> 与一个（同样的）区分函数使邻域同时落在两者内；对有限多个取 <span class="s">min</span> 即可。<span class="s">∎</span></p>
+有限交：<span class="s">τ<sub>0</sub></span> 对“同一个函数的两个容许集”之交封闭——取 <span class="s">δ=min(ε<sub>1</sub>,ε<sub>2</sub>)</span> 即可。但两个<b>不同</b>函数的容许集之交，一般不是任何单个函数的小邻域，所以 <span class="s">τ<sub>0</sub></span> 本身不必对有限交封闭：最直观的一例是 <span class="s">X=ℝ²</span>、<span class="s">f<sub>1</sub>=x</span>、<span class="s">f<sub>2</sub>=y</span>——竖带与横带各自在 <span class="s">τ<sub>0</sub></span> 里，交（开方块）不在；离散版更短：<span class="s">X={1,2,3}</span>、<span class="s">f=(0,0,1)</span>、<span class="s">g=(0,1,0)</span>，则 <span class="s">{1,2},{1,3}∈τ<sub>0</sub></span> 而 <span class="s">{1}∉τ<sub>0</sub></span>。补救是标准的：<b>取 <span class="s">τ<sub>0</sub></span> 作基</b>，令 <span class="s">τ</span> 为 <span class="s">τ<sub>0</sub></span> 的有限交之任意并；基的判据取 <span class="s">B<sub>3</sub>=B<sub>1</sub>∩B<sub>2</sub></span> 即成立。于是空集、<span class="s">X</span>、任意并、有限交四条全部由“基生成”这一步给出。<span class="s">∎</span></p>
 
-<p>这个证明只用了“开区间的有限交仍是开区间”这一条实数性质，因此它对任何拓扑空间作为取值域都成立。这是标准结论（初始拓扑），本书把它重新表述为“区分生成拓扑”。</p>
+<p>这个证明只用了“开区间是实轴上的开集”这一条，因此取值域换成任何拓扑空间都成立——这正是<b>初始拓扑</b>（由一族映射 <span class="s">f<sub>α</sub></span> 拉回的开集生成的最弱拓扑）。本书把它重新表述为“区分生成拓扑”。要承认的代价写在明处：<b>三条公理里，空集与任意并是构造给的，有限交由“取基”这一步给的</b>；若坚持只取 (7.1) 本身作开集，有限交会失败（上面的开方块反例），公理就不是“自动成立”而是“须补一步”。</p>
 
 <h3 id="sec7-4">7.4　经典概念在生成拓扑下成为推论</h3>
 
@@ -50,7 +50,7 @@
 
 <h3 id="sec7-5">7.5　为什么“稳定”要用开区间写</h3>
 
-<p>定理 7.1 用的是开区间：<span class="s">f<sub>α</sub>(x)</span> 的一个小范围仍落在 <span class="s">U</span> 里。若改用闭区间（允许端点相撞），有限交这一条就不再自动成立——两个闭区间可以在端点相接而不重叠，交为空，于是“交”可能把两个开集变成空集，违反公理。</p>
+<p>定理 7.1 用的是开区间：<span class="s">f<sub>α</sub>(x)</span> 的一个小范围仍落在 <span class="s">U</span> 里。若改用闭区间，拓扑照样生成得出（基的判据不看开闭），但<b>“稳定”的含义变了</b>：端点相撞也算稳定，于是稳定区把边界点一并吃进去，而边界正是本书里最不稳的地方（<span class="s">P=1</span>）。这不是公理失败，是判据失去分辨力。</p>
 
 <p>这件小事说明生成拓扑的一个特点：<b>“稳定”必须留有余量，开区间就是余量。</b>它同时解释了为什么第 6 章要求阈值严格不等式：<span class="s">|f(x)−f(y)|&gt;θ</span> 里的“大于”正是为了留出余量。若改成“大于等于”，大量日常判断会落在边界上，而边界在生成拓扑里是最不稳定的区域（<span class="s">P=1</span>）。</p>
 

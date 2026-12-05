@@ -1,118 +1,128 @@
-<h2 class="chapter">附录 D　可证伪登记簿（append-only）</h2>
+<h2 class="chapter">附录 E　工具与清单</h2>
 
-<p class="lead">只追加，不改旧行。每条四栏：命题、判据、结果、日期。已裁决的写结果，未裁决的写“未执行”。本附录不含定理，它记录的是“哪条主张已经出局、哪条还在场上”。</p>
+<p class="lead">四张表，可以复印下来用：区分语法四问、同构价位判定、迁移验收、复算清单。它们不解释理论，只保证你不漏项。</p>
 
-<h3>D.1　规则</h3>
+
+
+<p class="lead">只收本书自造或重新定义的 26 个词。标准数学词（谱、σ-代数、Weyl 律）不在其中——它们在教科书里已有中英对照。</p>
+
+<table class="nat">
+<tr><th class="l">中文</th><th class="l">English</th><th class="l">一句话</th></tr>
+<tr><td class="l">区分</td><td class="l">distinction</td><td class="l">一次把两件事分开的动作</td></tr>
+<tr><td class="l">区分动作</td><td class="l">act of distinction</td><td class="l">四元组（对象、属性、阈值、观察者对）</td></tr>
+<tr><td class="l">区分强度</td><td class="l">distinction strength</td><td class="l">顶点上的标量 D_v(t)</td></tr>
+<tr><td class="l">区分模量</td><td class="l">modulus of distinction</td><td class="l">ω(δ)：区分尺度到响应上界的映射</td></tr>
+<tr><td class="l">可比</td><td class="l">comparability</td><td class="l">两条比较须在同一属性函数上进行</td></tr>
+<tr><td class="l">阈值可传递</td><td class="l">threshold transitivity</td><td class="l">换阈值须重报结论</td></tr>
+<tr><td class="l">可复算</td><td class="l">recomputability</td><td class="l">他人可重跑并得到容差内一致的结果</td></tr>
+<tr><td class="l">生成拓扑</td><td class="l">generative topology</td><td class="l">由区分族生成的初始拓扑</td></tr>
+<tr><td class="l">本体论内容</td><td class="l">ontological content</td><td class="l">P[x]=w(x)/θ</td></tr>
+<tr><td class="l">二次型</td><td class="l">quadratic form</td><td class="l">Q(u)=½⟨u,Au⟩</td></tr>
+<tr><td class="l">对称双线性形式</td><td class="l">symmetric bilinear form</td><td class="l">B(u,v)，由极化恒等式还原</td></tr>
+<tr><td class="l">谱各向异性</td><td class="l">spectral anisotropy</td><td class="l">R=λ_n/λ_2</td></tr>
+<tr><td class="l">中间相</td><td class="l">intermediate phase</td><td class="l">β₁<β<β₂：局部已解锁、全局未解锁</td></tr>
+<tr><td class="l">解锁序</td><td class="l">unlocking order</td><td class="l">模式按 λ_k 从大到小的出现次序</td></tr>
+<tr><td class="l">临界耦合</td><td class="l">critical coupling</td><td class="l">β₁=α/λ_n 与 β₂=α/λ_2</td></tr>
+<tr><td class="l">离散退化</td><td class="l">discrete degeneration</td><td class="l">连续侧 β₁=0，两阶段塌缩为一个门槛</td></tr>
+<tr><td class="l">谱方差量</td><td class="l">spectral variance measure</td><td class="l">κ=½Var(λ)</td></tr>
+<tr><td class="l">解锁密度</td><td class="l">unlocking density</td><td class="l">N(Λ)，连续侧按 Λ^{d/2} 增长</td></tr>
+<tr><td class="l">价位</td><td class="l">grade of sameness</td><td class="l">同构／等价／同调／类比</td></tr>
+<tr><td class="l">断裂探针</td><td class="l">fracture probe</td><td class="l">边界／操作／不变量／反例四条检查</td></tr>
+<tr><td class="l">覆盖表</td><td class="l">coverage table</td><td class="l">三十六领域 × 三字段 × 三级</td></tr>
+<tr><td class="l">可裁决性</td><td class="l">adjudicability</td><td class="l">能否在一天内被第三方复核</td></tr>
+<tr><td class="l">登记簿</td><td class="l">register</td><td class="l">append-only 的可证伪记录</td></tr>
+<tr><td class="l">杀手实验</td><td class="l">killer experiment</td><td class="l">能推翻一条主张的最小实验</td></tr>
+<tr><td class="l">成本函数</td><td class="l">cost function</td><td class="l">Δ=n_new−n_lost−λ·n_assum</td></tr>
+<tr><td class="l">最小可复算单元</td><td class="l">minimum recomputable unit</td><td class="l">一个输入、一条断言、一次计算</td></tr>
+</table>
+
+<p><b>用法：</b>写英文摘要或投稿时，直接取这张表，不要另起译名；同一个词在系列其他著作里也用这一套。
+表里没有的词，说明它不在本书的语言范围内——需要时请先补一行，再使用。</p>
+<h3>E.1　区分语法四问</h3>
+<table class="nat">
+<tr><th class="l">#</th><th class="l">问</th><th class="l">答不上来说明</th></tr>
+<tr><td class="l">1</td><td class="l">属性函数 <span class="s">f</span> 是什么？</td><td class="l">比较不可比（规则 10.1）</td></tr>
+<tr><td class="l">2</td><td class="l">阈值 <span class="s">θ</span> 是多少？</td><td class="l">结论随口径漂移（规则 10.2）</td></tr>
+<tr><td class="l">3</td><td class="l">换 <span class="s">θ</span> 结论变不变？</td><td class="l">把阈值当成对象（10.3 第一类错误）</td></tr>
+<tr><td class="l">4</td><td class="l">别人能不能复算？</td><td class="l">只能算 C 级（规则 10.3）</td></tr>
+</table>
+
+<h3>E.2　同构价位判定</h3>
+<table class="nat">
+<tr><th class="l">你手里有什么</th><th class="l">最高只能到</th></tr>
+<tr><td class="l">双向显式映射 + 全部公理验证</td><td class="l">同构</td></tr>
+<tr><td class="l">商掉某个结构后的同构</td><td class="l">等价（必须说清商掉什么）</td></tr>
+<tr><td class="l">一组不变量的相等</td><td class="l">同调（必须列出不变量清单）</td></tr>
+<tr><td class="l">若干特征的相似</td><td class="l">类比（必须标 C 级）</td></tr>
+</table>
+
+<h3>E.3　迁移验收（三条线）</h3>
 <ul>
-<li>判据必须在结果之前写下；结果出来之后不许改判据（改动请新增一行）。</li>
-<li>一条记录的状态只有三种：<b>成立</b>（判据命中）、<b>出局</b>（判据反向命中）、<b>未执行</b>。</li>
-<li>“出局”不等于“定理错”：多数出局推翻的是<b>越界读法</b>（例如“谱等于结构”），定理本身仍然成立。</li>
+<li><b>能写出量</b>：目标领域里有一个明确的公式或测量。</li>
+<li><b>能算例</b>：至少一个可复算的数字。</li>
+<li><b>能推翻</b>：写得出“什么情况算它错”。</li>
 </ul>
+<p>三条全过＝可复算迁移（本书记三条：容量、τ、三性，见第 21 章）；缺一条＝类比。</p>
 
-<h3>D.2　已裁决</h3>
+<h3>E.4　复算清单</h3>
 <table class="nat">
-<tr><th class="l">#</th><th class="l">命题</th><th class="l">判据</th><th class="l">结果</th></tr>
-<tr><td class="l">R1</td><td class="l">“局部总先于全局”（第 17 章）</td><td class="l">有向图上 <span class="s">Re(λ<sub>k</sub>)</span> 的序</td><td class="l">出局：存在 6 顶点有向图使全局先增长（16.5）</td></tr>
-<tr><td class="l">R2</td><td class="l">“谱刻画结构”</td><td class="l">构造同谱不同构图</td><td class="l">出局：6 顶点两图（18.5、B.4）</td></tr>
-<tr><td class="l">R3</td><td class="l">“离散与连续只差一个常数”</td><td class="l"><span class="s">R</span> 是否随分辨率收敛</td><td class="l">出局：<span class="s">R∼n²</span> 发散（19.1）</td></tr>
-<tr><td class="l">R4</td><td class="l">“曲率可以写成谱的一侧”</td><td class="l">局部信息是否保留</td><td class="l">部分出局：整体恒等式成立、局部丢失（2.5）</td></tr>
-<tr><td class="l">R5</td><td class="l">“正则族的 R 下界是 <span class="s">2d/(d−2√(d−1))</span>”</td><td class="l">非二分族上 <span class="s">λ<sub>n</sub></span> 能否达到 <span class="s">2d</span></td><td class="l">更正：只有二分图取 <span class="s">2d</span>；非二分族的下界是 <span class="s">(d+2√(d−1))/(d−2√(d−1))</span>，<span class="s">d→∞</span> 时趋于 1（2026-11-04；18.6、A.12、B.13、登记簿 G10）</td></tr>
+<tr><th class="l">□</th><th class="l">项</th><th class="l">对应</th></tr>
+<tr><td class="l">□</td><td class="l">构造图的拉普拉斯并求谱</td><td class="l">附录 B 代码</td></tr>
+<tr><td class="l">□</td><td class="l">核对 <span class="s">λ<sub>2</sub></span>、<span class="s">λ<sub>n</sub></span>、<span class="s">R</span> 与表 18.1</td><td class="l">第 18 章</td></tr>
+<tr><td class="l">□</td><td class="l">核对网格 <span class="s">R</span> 与 <span class="s">(8/π²)n²</span></td><td class="l">表 19.1</td></tr>
+<tr><td class="l">□</td><td class="l">核对 <span class="s">λ<sub>2</sub>/h²→π²</span></td><td class="l">表 19.1 末列</td></tr>
+<tr><td class="l">□</td><td class="l">核对 <span class="s">κ=½Var(λ)</span></td><td class="l">命题 20.1</td></tr>
+<tr><td class="l">□</td><td class="l">核对同谱反例的谱与度序列</td><td class="l">附录 B.4</td></tr>
 </table>
 
-<h3>D.3　未执行</h3>
-<table class="nat">
-<tr><th class="l">#</th><th class="l">命题</th><th class="l">判据</th><th class="l">状态</th></tr>
-<tr><td class="l">O1</td><td class="l">构造差额是不依赖构造的结构量</td><td class="l">一族构造下它是否不变</td><td class="l">已撤回</td></tr>
-<tr><td class="l">O2</td><td class="l"><span class="s">R</span> 有 <span class="s">O(n)</span> 的紧界</td><td class="l">找出与直径无关的下界</td><td class="l">未执行</td></tr>
-<tr><td class="l">O3</td><td class="l">三性在紧预算下确实至多取二</td><td class="l">找到一个三样满格且预算共享的系统</td><td class="l">未执行</td></tr>
-<tr><td class="l">O4</td><td class="l">第 10 章的语法在外部领域仍然可用</td><td class="l">法律涵摄的完整编码</td><td class="l">未执行</td></tr>
-<tr><td class="l">O5</td><td class="l"><span class="s">R</span> 的缩放结论对随机几何图成立</td><td class="l">取图序列并测 <span class="s">R</span></td><td class="l">未执行</td></tr>
-</table>
+<h3 id="secC-5">E.5　读前与读后两张检查表</h3>
 
-<div class="box"><p><b>求反馈的唯一格式：</b>在本表新增一行（不改旧行），写明命题、判据、你的结果。没有判据的记录不予登记——这一条对作者与读者同样适用。</p></div>
+<p><b>读前（3 分钟）。</b>① 这本书承诺的是哪一级统一？② 它的硬核在哪一章、有几条定理？③ 它的边界写在哪一页？④ 它有没有登记簿？⑤ 它的数字能不能复算？</p>
 
-<h3 id="secD-4">D.4　登记簿的校验脚本与当前状态</h3>
-
-<p>六行校验脚本足以核对整本登记簿：<b>①</b> 每行七列；<b>②</b> <span class="s">status∈{成立,出局,未执行}</span>；<b>③</b> <span class="s">出局</span>行必须非空 <span class="s">result</span>；<b>④</b> <span class="s">hash_prev</span> 等于上一行的哈希；<b>⑤</b> <span class="s">date</span> 不早于 <span class="s">criterion</span> 的登记日；<b>⑥</b> 行数不减（append-only）。</p>
+<p><b>读后（5 分钟）。</b>① 我能复述三条结论并说出它们的等级吗？② 我知道哪一条最弱、为什么弱吗？③ 我能举出一个它不适用的情形吗？④ 我能在自己领域里找到一个可复算的量吗？⑤ 我知道下一步该做什么吗？</p>
 
 <table class="nat">
-<tr><th class="l">状态</th><th class="l">条数</th><th class="l">变化</th><th class="l">判据是否写明</th></tr>
-<tr><td class="l">出局</td><td class="l">4</td><td class="l">无（R1—R4 保持）</td><td class="l">是</td></tr>
-<tr><td class="l">成立</td><td class="l">0</td><td class="l">无</td><td class="l">—</td></tr>
-<tr><td class="l">未执行</td><td class="l">5</td><td class="l">新增 O5（随机几何图的 R 缩放）</td><td class="l">是</td></tr>
+<tr><th class="l">检查项</th><th class="l">读前答不出</th><th class="l">读后答不出</th></tr>
+<tr><td class="l">统一等级</td><td class="l">这本书没定位</td><td class="l">我没抓住主张</td></tr>
+<tr><td class="l">硬核位置</td><td class="l">没有可检查的部分</td><td class="l">我只读了叙事</td></tr>
+<tr><td class="l">边界</td><td class="l">它在过度承诺</td><td class="l">我还没找到反驳点</td></tr>
+<tr><td class="l">登记簿</td><td class="l">无法裁决</td><td class="l">我不知道它错过什么</td></tr>
+<tr><td class="l">可复算</td><td class="l">只能相信</td><td class="l">我还没动手</td></tr>
 </table>
 
-<p>本书登记簿的现状是“<b>出局多于成立</b>”，这不是坏消息：一个只有成立的登记簿，通常意味着判据写得太松。四条出局各自推翻了一条越界读法，而定理本身仍然成立——<b>这正是“分级＋登记”想达到的效果：让部分错误可以被精确表达。</b></p>
-
-<h3 id="secD-5">D.5　两则完整登记实例（含判据原文）</h3>
-
-<p>登记簿的格式是否够用，要看它能不能容纳一次真实的裁决。两则实例，判据照抄原文。</p>
-
-<p><b>实例一（R2，已出局）。</b>命题：「谱各向异性 <span class="s">R</span> 可以作为图的结构指纹」。判据原文：「若存在两个非同构图，其拉普拉斯谱完全相同，则本命题出局」。结果：在 <span class="s">n=6</span> 的全部连通图中找到一对（边集见附录 B.4），度序列分别为 <span class="s">3,3,3,2,2,1</span> 与 <span class="s">4,2,2,2,2,2</span>，谱同为 <span class="s">0, 0.7639, 2, 3, 3, 5.2361</span>。裁决：出局。</p>
-
-<p><b>实例二（O3，未执行）。</b>命题：「三性在紧预算下确实至多取二」。判据原文：「若找到一个系统，三样满格、预算确实共享且确实紧，则命题出局；若三年内无人找到，则记『未发现反例』，不升级」。状态：未执行。<b>注意判据里写了「不升级」</b>——这是为了避免「没被推翻就等于成立」的默认。</p>
+<h3 id="secC-6">E.6　一页判定表：这本书的哪一条能用在你的问题上</h3>
 
 <table class="nat">
-<tr><th class="l">要素</th><th class="l">实例一</th><th class="l">实例二</th></tr>
-<tr><td class="l">判据是否可执行</td><td class="l">是（枚举即可）</td><td class="l">部分（依赖他人尝试）</td></tr>
-<tr><td class="l">结果是否可复核</td><td class="l">是（附录 B.4 给边集）</td><td class="l">—</td></tr>
-<tr><td class="l">裁决是否留痕</td><td class="l">是（R2 一行 + 正文 18.5 节）</td><td class="l">是（O3 一行）</td></tr>
+<tr><th class="l">你的对象</th><th class="l">可用</th><th class="l">不可用</th></tr>
+<tr><td class="l">有限无向连通图</td><td class="l">第 16—19 章全部</td><td class="l">—</td></tr>
+<tr><td class="l">有向图</td><td class="l">第 16.5 节的警告</td><td class="l">定理 16.1、17.1</td></tr>
+<tr><td class="l">加权图</td><td class="l">第 16.9 节</td><td class="l">命题 18.1 的界（要改）</td></tr>
+<tr><td class="l">紧流形</td><td class="l">第 19 章</td><td class="l">两阶段结构（β₁=0）</td></tr>
+<tr><td class="l">有度量的数据</td><td class="l">第 11—15 章</td><td class="l">第 16—20 章（无谱可算）</td></tr>
+<tr><td class="l">只有序关系</td><td class="l">第 7 章</td><td class="l">第 11 章起（无度量）</td></tr>
 </table>
 
-<p>两则实例说明了两件事：<b>判据要写成「若…则出局」的形态</b>，而不是「看情况」；<b>未执行也要留痕，并写明「不升级」</b>，否则读者会把它当成已被验证。</p>
+<p>这张表是全书的“适用速查”：<b>先找到你的对象在哪一行，再看“不可用”那一列，就知道哪些结论不能引。</b>比逐章读快得多。</p>
 
-<p>这也是本书对「可证伪」的最低要求：<b>不是每条都被证伪，而是每条都写明了怎样才算被证伪。</b>写不出这句话的条目，不该进登记簿，也不该进正文。</p>
+<h3 id="secC-7">E.7　五步复算协议（适用于任何“推向连续”的主张）</h3>
 
-<h3 id="secD-6">D.6　登记簿与正文的对应关系</h3>
-
-<p>登记簿不是附录里的孤立表格，它与正文一一对应。四行对应关系列在下面，读者可以双向核对。</p>
-
-<table class="nat">
-<tr><th class="l">登记项</th><th class="l">正文位置</th><th class="l">正文写了什么</th><th class="l">附录写了什么</th></tr>
-<tr><td class="l">R1</td><td class="l">16.5 节</td><td class="l">有向图反例，前提补「对称」</td><td class="l">命题、判据、结果</td></tr>
-<tr><td class="l">R2</td><td class="l">18.5 节</td><td class="l">同谱反例，撤回「谱＝结构」</td><td class="l">同上 + 边集指向 B.4</td></tr>
-<tr><td class="l">R3</td><td class="l">19.2 节</td><td class="l">R 随 n² 发散，撤回「只差一个常数」</td><td class="l">同上</td></tr>
-<tr><td class="l">R4</td><td class="l">2.5 节</td><td class="l">曲率→谱：整体保住、局部丢失</td><td class="l">同上</td></tr>
-</table>
-
-<p>四条对应关系的共同点：<b>正文写「这对结论意味着什么」，附录写「怎样才算被推翻」。</b>两者分工明确，缺一不可——只有正文，读者不知道边界；只有附录，读者不知道影响。</p>
-
-<p>这套分工也解释了为什么附录 D 要放在最后：<b>它是对全书的「负向索引」</b>——按它查，能查到每条结论的失败条件；按正文查，能查到每条失败条件影响了哪条结论。</p>
-
-<h3 id="secD-7">D.7　如果只剩一页：登记簿的读法</h3>
-
-<p>时间不够的读者，只需读这一页，就能判断本书的可信度。</p>
+<p>本书第 19 章的结论，可以用一套与对象无关的五步协议复核。任何“离散收敛到连续”的主张都适用。</p>
 
 <ol>
-<li>数一数「出局」几条：<b>四条</b>。零条意味着判据太松；十条以上意味着框架已被自己拆掉。</li>
-<li>看每条出局推翻的是什么：<b>四条全部推翻「越界读法」，没有一条推翻定理本身。</b>这说明定理与解读是分开的。</li>
-<li>数一数「未执行」几条：<b>五条</b>。它们对应第 24 章的十二问，其中九个可一人完成。</li>
-<li>看有没有「成立」条目：<b>零条</b>。本书没有一条主张是通过登记被「确认」的——确认靠定理，登记只负责否定。</li>
-</ol>
-
-<p>四条读法合起来是一句话：<b>这本书记住了自己错在哪，也记住了自己还没做什么。</b>至于它对不对，得看第 16—20 章的定理，以及附录 B 的数字能不能被你复现。</p>
-
-<h3 id="secD-8">D.8　这本书没能回答的五个问题</h3>
-
-<p>登记簿记的是「已裁决」与「未执行」。还有一类问题连判据都写不出来，只能记在这里。</p>
-
-<ol>
-<li><b>「区分」是不是唯一的原始动作？</b>能写出判据的版本已反驳过（第 5.5 节：范畴论也要先分开对象）。但「唯一」这个词本身没有判据——除非有人给出一个不依赖区分的生成系统，并证明它更强。</li>
-<li><b>R 的界能不能到 O(n)？</b>这个问题有判据（找反例或给证明），已登记为 O2；但它与「有没有更好的不变量」混在一起时，就说不清了。</li>
-<li><b>两阶段现象在真实系统里有多常见？</b>第 20 章的覆盖表给了 36 个领域，但没有一个做过「在真实数据上测 R」的实测。要回答它，需要 36 次独立的数据工作。</li>
-<li><b>一个构造差额到底是不是结构量？</b>这条曾登记为 O1，现已撤回。它的困难不在算，而在「一族构造」的边界定不下来——定多宽算「同一类」？</li>
-<li><b>这套语言能不能被别的作者使用？</b>这是最终的检验，也是最没有判据的一个：除非有人真的用它写了一篇独立论文，否则无从判断。</li>
+<li><b>写清参数化</b>：<span class="s">n</span> 或 <span class="s">h</span>；若是网络，写清抽样规则。</li>
+<li><b>算两个极端特征值</b>：<span class="s">λ<sub>2</sub></span> 与 <span class="s">λ<sub>n</sub></span>（用 <code>eigvalsh</code>）。</li>
+<li><b>双对数拟合</b> <span class="s">R(n)</span>：指数接近 2 则与网格同型；接近 0 则与膨胀族同型。</li>
+<li><b>同时算缩放谱</b> <span class="s">λ<sub>2</sub>/h²</span>：应收敛到常数（连续侧第一特征值）。</li>
+<li><b>换边界条件重做</b>：结论若变，说明它依赖边界而不是几何。</li>
 </ol>
 
 <table class="nat">
-<tr><th class="l">问题</th><th class="l">有无判据</th><th class="l">需要什么</th><th class="l">谁来答</th></tr>
-<tr><td class="l">1 唯一性</td><td class="l">无</td><td class="l">一个更强的生成系统</td><td class="l">基础数学</td></tr>
-<tr><td class="l">2 R 的界</td><td class="l">有（O2）</td><td class="l">一个新想法</td><td class="l">谱图论</td></tr>
-<tr><td class="l">3 现实中的 R</td><td class="l">有</td><td class="l">36 次数据工作</td><td class="l">领域专家</td></tr>
-<tr><td class="l">4 构造差额</td><td class="l">已撤回（O1）</td><td class="l">一族构造的定义</td><td class="l">构造数学</td></tr>
-<tr><td class="l">5 可用性</td><td class="l">无</td><td class="l">一篇独立论文</td><td class="l">别人</td></tr>
+<tr><th class="l">步骤</th><th class="l">失败的样子</th><th class="l">说明什么</th></tr>
+<tr><td class="l">3</td><td class="l">拟合指数在 1 附近</td><td class="l">不是网格型，可能是分形或网络</td></tr>
+<tr><td class="l">4</td><td class="l"><span class="s">λ<sub>2</sub>/h²</span> 不收敛</td><td class="l">缩放写错，或谱不是拉普拉斯谱</td></tr>
+<tr><td class="l">5</td><td class="l">换边界后指数变</td><td class="l">结论是边界效应的产物</td></tr>
 </table>
 
-<p>五个问题里只有三个有判据。<b>把「没有判据的问题」单独列出来，本身就是一种交代</b>：它们不是「待研究」，而是「还不知道怎样才算研究」。</p>
+<p>五步里第 5 步最少被做，却最能识破假象：<b>环面与网格的 <span class="s">R</span> 差四倍，唯一原因就是边界条件</b>（第 19.3b 节）。若不换边界，就会把“边界的效应”误记成“几何的性质”。</p>
 
-<p>这一节也是全书的最后一个动作：<b>把作者做不到的事，交给读者。</b>第五问尤其如此——一本书能否被使用，只能由使用者来回答。</p>
+<p><b>这套协议也是本书对读者的邀请：</b>不必相信第 19 章，按五步在你自己熟悉的对象上跑一遍；若指数与本书不同，那正是新结果的入口。</p>
