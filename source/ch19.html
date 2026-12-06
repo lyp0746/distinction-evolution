@@ -33,7 +33,7 @@
 
 <h3 id="sec19-3">19.3　定理：连续侧第二个门槛消失</h3>
 
-<p><b>定理 19.1（连续退化）。</b>设 <span class="s">M</span> 是紧连通黎曼流形，<span class="s">dim M≥1</span>，Laplace–Beltrami 算子 <span class="s">−Δ</span> 的谱为 <span class="s">0=μ<sub>0</sub>&lt;μ<sub>1</sub>≤μ<sub>2</sub>≤⋯↑∞</span>。则对任意 <span class="s">α&gt;0</span>：<span class="s">β<sub>1</sub>=α/μ<sub>max</sub>=0</span>，<span class="s">β<sub>2</sub>=α/μ<sub>1</sub>&gt;0</span>。于是每个 <span class="s">β∈(0,β<sub>2</sub>)</span> 都处于“中间相”。</p>
+<p><b>定理 19.2（连续退化）。</b>设 <span class="s">M</span> 是紧连通黎曼流形，<span class="s">dim M≥1</span>，Laplace–Beltrami 算子 <span class="s">−Δ</span> 的谱为 <span class="s">0=μ<sub>0</sub>&lt;μ<sub>1</sub>≤μ<sub>2</sub>≤⋯↑∞</span>。则对任意 <span class="s">α&gt;0</span>：<span class="s">β<sub>1</sub>=α/μ<sub>max</sub>=0</span>，<span class="s">β<sub>2</sub>=α/μ<sub>1</sub>&gt;0</span>。于是每个 <span class="s">β∈(0,β<sub>2</sub>)</span> 都处于“中间相”。</p>
 
 <p><b>证明。</b>紧流形上 <span class="s">−Δ</span> 的谱无上界（Weyl 律，见第 19 章），故 <span class="s">μ<sub>max</sub>=∞</span>，<span class="s">β<sub>1</sub>=α/∞=0</span>。对任意 <span class="s">β&gt;0</span>，总存在足够大的 <span class="s">k</span> 使 <span class="s">βμ<sub>k</sub>&gt;α</span>，即总有模式在增长；而 <span class="s">β&lt;α/μ<sub>1</sub></span> 时最低非零模式仍在衰减。<span class="s">∎</span></p>
 
@@ -144,21 +144,21 @@
 
 <p>这套协议对随机几何图、渗流团簇、真实网络都适用；只要第 1 步能给出可算谱。<b>协议的价值在于：它把“推向连续”从一句主张变成五步操作。</b></p>
 
-<div class="box box-takeaway"><p><b>本章主张。</b>紧流形上没有“最大的那个特征值”，因此第 16—19 章的“两个临界点”结构不能整体搬过去。取而代之的是<b>密度</b>：由 Weyl 律，耦合强度 <span class="s">β</span> 下已解锁的模式数按 <span class="s">(β/α)<sup>d/2</sup></span> 增长（定理 20.1）。另一个可搬过去的是恒等式 <span class="s">κ=½Var(λ)</span>（命题 20.1），因为它是纯代数的。</p></div>
-
 <p class="lead" data-story="1">调音师在给一面大鼓调音。有人问：“最高那个音是多少？”他敲了敲鼓面：<b>“没有最高。你敲得越急，出来的音越高，而且越来越高。”</b></p>
 
-<h3 id="sec19-10">19.10　连续的谱：为什么连续侧要换对象</h3>
+<p><b>转折。</b>前九节把“加密”推到连续极限，结论仍留在离散侧：<span class="s">R</span> 有界、有两个门槛。下一半换一个对象——不看“最大的那个特征值”，而看“有多少个模式被解锁”。<b>紧流形上没有“最后那个模式”，于是“两个台阶”变成一条密度曲线。</b></p>
 
-<p>第 19 章的定理 19.1 已经说明：连续侧 <span class="s">μ<sub>max</sub>=∞</span>，所以 <span class="s">β<sub>1</sub>=0</span>。这不是缺陷，而是压缩的代价：有限图有“最后一个模式”，连续流形没有。要继续在连续侧工作，必须换一个对象——从“两个端点”换成“计数函数”。</p>
+<h3 id="sec19-10">19.10　转折：连续侧为什么要换一个对象</h3>
+
+<p>定理 19.2 已经说明：连续侧 <span class="s">μ<sub>max</sub>=∞</span>，所以 <span class="s">β<sub>1</sub>=0</span>。这不是缺陷，而是压缩的代价：有限图有“最后一个模式”，连续流形没有。要继续在连续侧工作，必须换一个对象——从“两个端点”换成“计数函数”。</p>
 
 
 
-<p><b></p><h3 id="sec19-11">19.11　Weyl 定律与解锁密度</h3>
+<h3 id="sec19-11">19.11　Weyl 定律与解锁密度</h3>
 
-<p><b>定理 20.1（Weyl，1911）。</b>设 <span class="s">M</span> 是 <span class="s">d</span> 维紧黎曼流形，<span class="s">N(Λ)=#{k: μ<sub>k</sub>≤Λ}</span>，则
-<div class="eq"><span class="body"><math display="block"><mi>N</mi><mo>(</mo><mi>Λ</mi><mo>)</mo><mo>~</mo><msub><mi>ω</mi><mi>d</mi></msub><mo>·</mo><mi mathvariant="normal">vol</mi><mo>(</mo><mi>M</mi><mo>)</mo><mo>/</mo><mo>(</mo><mn>2</mn><mi>π</mi><msup><mo>)</mo><mi>d</mi></msup><mo>·</mo><msup><mi>Λ</mi><mi>d</mi><mo>/</mo><mn>2</mn></msup><mo>(</mo><mi>Λ</mi><mo>→</mo><mo>∞</mo><mo>)</mo></math></span><span class="num">(20.1)</span></div>
-其中 <span class="s">ω<sub>d</sub></span> 是单位球体积。〔已知，A／甲〕</p>
+<p><b>定理 19.4（Weyl，1911）。</b>设 <span class="s">M</span> 是 <span class="s">d</span> 维紧黎曼流形，<span class="s">N(Λ)=#{k: μ<sub>k</sub>≤Λ}</span>，则</p>
+<div class="eq"><span class="body"><math display="block"><mi>N</mi><mo>(</mo><mi>Λ</mi><mo>)</mo><mo>~</mo><msub><mi>ω</mi><mi>d</mi></msub><mo>·</mo><mi mathvariant="normal">vol</mi><mo>(</mo><mi>M</mi><mo>)</mo><mo>/</mo><mo>(</mo><mn>2</mn><mi>π</mi><msup><mo>)</mo><mi>d</mi></msup><mo>·</mo><msup><mi>Λ</mi><mi>d</mi><mo>/</mo><mn>2</mn></msup><mo>(</mo><mi>Λ</mi><mo>→</mo><mo>∞</mo><mo>)</mo></math></span><span class="num">(19.2)</span></div>
+<p>其中 <span class="s">ω<sub>d</sub></span> 是单位球体积。〔已知，A／甲〕</p>
 
 <p>代入 <span class="s">Λ=β/α</span> 得：<b>“已解锁模式数”在连续侧是一个按 <span class="s">β<sup>d/2</sup></span> 增长的密度，而不是一个两级台阶。</b>单位正方形（<span class="s">d=2</span>，面积 1，<span class="s">ω<sub>2</sub>=π</span>）给出 <span class="s">N(Λ)~π·1/(2π)<sup>2</sup>·Λ=Λ/(4π)≈0.0796Λ</span>。下表用 40×40 网格核对（计数对网格加密不敏感，见附录 B.3）：</p>
 
@@ -174,8 +174,8 @@
 
 <h3 id="sec19-12">19.12　热核与 κ 恒等式</h3>
 
-<p><b>命题 20.1（谱方差恒等式）。</b>令 <span class="s">Z(t)=Σ<sub>k</sub>e<sup>−tλ<sub>k</sub></sup></span>，定义 <span class="s">κ := ½·(d²/dt²)log Z(t)|<sub>t=0</sub></span>。则
-<div class="eq"><span class="body"><math display="block"><mi>κ</mi><mo>=</mo><mi>½</mi><mi mathvariant="normal">Var</mi><mo>(</mo><mi>λ</mi><mo>)</mo><mo>=</mo><mi>½</mi><mo>[</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mi>²</mi><mo>−</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mo>)</mo><mi>²</mi><mo>]</mo></math></span><span class="num">(20.2)</span></div></p>
+<p><b>命题 19.5（谱方差恒等式）。</b>令 <span class="s">Z(t)=Σ<sub>k</sub>e<sup>−tλ<sub>k</sub></sup></span>，定义 <span class="s">κ := ½·(d²/dt²)log Z(t)|<sub>t=0</sub></span>。则</p>
+<div class="eq"><span class="body"><math display="block"><mi>κ</mi><mo>=</mo><mi>½</mi><mi mathvariant="normal">Var</mi><mo>(</mo><mi>λ</mi><mo>)</mo><mo>=</mo><mi>½</mi><mo>[</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mi>²</mi><mo>−</mo><mo>(</mo><mfrac><mrow><mn>1</mn></mrow><mrow><mi>n</mi></mrow></mfrac><mo>Σ</mo><msub><mi>λ</mi><mi mathvariant="normal">k</mi></msub><mo>)</mo><mi>²</mi><mo>]</mo></math></span><span class="num">(19.3)</span></div>
 
 <p><b>证明。</b><span class="s">Z(0)=n</span>，<span class="s">Z′(0)=−Σλ<sub>k</sub></span>，<span class="s">Z″(0)=Σλ<sub>k</sub>²</span>。而 <span class="s">(log Z)″=Z″/Z−(Z′/Z)²</span>，代入即得 <span class="s">(log Z)″(0)=Var(λ)</span>，故 <span class="s">κ=½Var(λ)</span>。<span class="s">∎</span></p>
 
@@ -231,7 +231,7 @@
 <tr><td class="l"><span class="s">λ<sub>n</sub></span> 有限</td><td class="l"><span class="s">μ<sub>max</sub>=∞</span></td><td class="l">不能</td><td class="l">谱无上界（Weyl）</td></tr>
 <tr><td class="l">两阶段（两个门槛）</td><td class="l">一个门槛</td><td class="l">不能</td><td class="l">定理 19.1</td></tr>
 <tr><td class="l">解锁计数 <span class="s">N≤n</span></td><td class="l"><span class="s">N(Λ)~cΛ<sup>d/2</sup></span></td><td class="l">换成密度</td><td class="l">Weyl 律</td></tr>
-<tr><td class="l"><span class="s">κ=½Var(λ)</span></td><td class="l"><span class="s">κ</span> 由热核系数给</td><td class="l">能（代数）</td><td class="l">命题 20.1 只依赖求导</td></tr>
+<tr><td class="l"><span class="s">κ=½Var(λ)</span></td><td class="l"><span class="s">κ</span> 由热核系数给</td><td class="l">能（代数）</td><td class="l">命题 19.5 只依赖求导</td></tr>
 <tr><td class="l">同谱不同图</td><td class="l">等谱不等距（Sunada）</td><td class="l">能（现象同型）</td><td class="l">谱不决定几何</td></tr>
 </table>
 <p>五行里三行“不能直接搬”，但这不等于失败：<b>搬不过去的部分正是“缺口”的内容</b>，而搬得过去的两行（<span class="s">κ</span> 与同谱现象）给出了两个跨尺度的稳定事实。</p>
@@ -239,7 +239,7 @@
 <h3 id="sec19-18">19.18　热核两项展开的数值核对</h3>
 
 <p>把第 19.16 节的两项展开写成可核对的式子：对单位正方形（<span class="s">d=2</span>，面积 1），</p>
-<div class="eq"><span class="body"><math display="block"><mi mathvariant="normal">Tr</mi><msup><mi>e</mi><mi>t</mi><mi>Δ</mi></msup><mo>=</mo><mn>1</mn><mo>/</mo><mo>(</mo><mn>4</mn><mi>π</mi><mi>t</mi><mo>)</mo><mo>+</mo><mo>|</mo><mo>∂</mo><mi>M</mi><mo>|</mo><mo>/</mo><mo>(</mo><mn>8</mn><mi>√</mi><mo>(</mo><mi>π</mi><mi>t</mi><mo>)</mo><mo>)</mo><mo>+</mo><mi>O</mi><mo>(</mo><mn>1</mn><mo>)</mo></math></span><span class="num">(20.3)</span></div>
+<div class="eq"><span class="body"><math display="block"><mi mathvariant="normal">Tr</mi><msup><mi>e</mi><mi>t</mi><mi>Δ</mi></msup><mo>=</mo><mn>1</mn><mo>/</mo><mo>(</mo><mn>4</mn><mi>π</mi><mi>t</mi><mo>)</mo><mo>+</mo><mo>|</mo><mo>∂</mo><mi>M</mi><mo>|</mo><mo>/</mo><mo>(</mo><mn>8</mn><mi>√</mi><mo>(</mo><mi>π</mi><mi>t</mi><mo>)</mo><mo>)</mo><mo>+</mo><mi>O</mi><mo>(</mo><mn>1</mn><mo>)</mo></math></span><span class="num">(19.4)</span></div>
 <p>其中 <span class="s">|∂M|=4</span> 是周长。第二项就是表 19.2 里计数高于 Weyl 主项的原因：<b>Neumann 边界的热核第二项为正</b>，对应的计数修正形如 <span class="s">+|∂M|√Λ/(4π)</span>。这与“边界减少可用面积”的直觉相反——那是对 Dirichlet 边界的直觉；图拉普拉斯对应 Neumann，符号要反过来。</p>
 
 <p>核对方式：取 <span class="s">t=0.01,0.03,0.1</span>，算网格（<span class="s">n=40</span>，<span class="s">h=1/40</span>）的 <span class="s">Tr e<sup>tL/h²</sup></span>，与 <span class="s">1/(4πt)+1/(2√(πt))</span> 比较。三档残差应随 <span class="s">t</span> 增大，因为高阶项 <span class="s">O(1)</span> 的相对比重上升。<b>这条练习的用处不是验证公式，而是让人看到“Weyl 律的常数项从哪来”</b>——它来自边界，而不是体积。</p>
@@ -280,11 +280,11 @@
 <p>本书的处置是：在连续侧换成“密度 / 计数 / 核”三件可问的事（第 19.11 节）。这条换法不是技巧，而是<b>“对象变了，可问的问题也要变”</b>的直接后果——这也回到第 10 章的语法：阈值与属性，都要随对象重设。</p>
 
 <h3 id="sec19-21">19.21　2031 情景：当区分被外包给模型</h3>
-<p><b>情景推演（示意，C 级）。</b>把"划线"这件事交给模型，会同时改变三样东西：线的数量、线的粒度、以及谁对线负责。三条曲线：模型生成区分的成本（指数下降）、人核对区分的成本（线性）、以及"一个区分被采用"所需的共识（近似常数）。</p>
-<p>情景一（区分通胀）：线变得极多且极细，读者拿到的不是结构而是噪声；本书的"三条最小公理"变成筛选器，而不是生成器。情景二（区分标准化）：少数平台把区分固化成默认分类法，线的数量下降、粒度变粗，代价是"看不见的分类"重新出现。情景三（区分即服务）：划线被做成按需调用的接口，用户只拿到结果、不拿到理由——本书最在意的"可复核"被外包掉。</p>
-<p><b>互斥检验。</b>到 2029 年：若主流工具默认给出上百个细分类且无人核对，情景一成立；若跨平台分类法趋同且类目数下降，情景二成立；若用户无法查看"为什么这样分"，情景三成立。三条中任何一条被数据打中，本书关于"区分必须可复核"的主张就要在该场景下加限定。</p>
+<p><b>情景推演（示意，C 级）。</b>把“划线”这件事交给模型，会同时改变三样东西：线的数量、线的粒度、以及谁对线负责。三条曲线：模型生成区分的成本（指数下降）、人核对区分的成本（线性）、以及“一个区分被采用”所需的共识（近似常数）。</p>
+<p>情景一（区分通胀）：线变得极多且极细，读者拿到的不是结构而是噪声；本书的“三条最小公理”变成筛选器，而不是生成器。情景二（区分标准化）：少数平台把区分固化成默认分类法，线的数量下降、粒度变粗，代价是“看不见的分类”重新出现。情景三（区分即服务）：划线被做成按需调用的接口，用户只拿到结果、不拿到理由——本书最在意的“可复核”被外包掉。</p>
+<p><b>互斥检验。</b>到 2029 年：若主流工具默认给出上百个细分类且无人核对，情景一成立；若跨平台分类法趋同且类目数下降，情景二成立；若用户无法查看“为什么这样分”，情景三成立。三条中任何一条被数据打中，本书关于“区分必须可复核”的主张就要在该场景下加限定。</p>
 <h3 id="sec19-22">19.22　本章小结：推向连续，结论变了性质</h3>
-<p>两次极限给出的是同一个教训：把结论从有限对象推向连续，得到的不是"更精确的同一个结论"，而是换了一个结论。网格上 R=(8/π²)n² 是可算的闭式，连续侧第二个门槛消失、R 从常数变成 n²；换到流形，对象本身从"两个端点"换成"密度"，能搬过去的是代数恒等式，搬不过去的是 λn 与两阶段结构。这不是缺陷，是对象变了的直接后果；把它写成"缺陷"或写成"更强"，都是误读。</p>
+<p>两次极限给出的是同一个教训：把结论从有限对象推向连续，得到的不是“更精确的同一个结论”，而是换了一个结论。网格上 R=(8/π²)n² 是可算的闭式，连续侧第二个门槛消失、R 从常数变成 n²；换到流形，对象本身从“两个端点”换成“密度”，能搬过去的是代数恒等式，搬不过去的是 λn 与两阶段结构。这不是缺陷，是对象变了的直接后果；把它写成“缺陷”或写成“更强”，都是误读。</p>
 <div class="box box-takeaway"><p><b>一句话带走：</b>连续极限不是放大镜，是换地图——比例尺变了，地名也得重起。</p></div>
 
 <h3>19　本章文献（引用与延伸）</h3>
