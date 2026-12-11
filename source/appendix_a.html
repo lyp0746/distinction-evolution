@@ -156,3 +156,26 @@
 <p><b>证明。</b>由 Weyl 律 <span class="s">N(Λ)~cΛ<sup>d/2</sup></span>，<span class="s">N(Λ)→∞</span> 对任意 <span class="s">Λ</span>，故 <span class="s">μ<sub>k</sub></span> 无上界，<span class="s">μ<sub>max</sub>=∞</span>，第一式得证。第二式由 <span class="s">μ<sub>1</sub>&gt;0</span>（连通性）与 <span class="s">α&gt;0</span> 直接给出。<span class="s">∎</span></p>
 
 <p>两条式子合起来的含义是：<b>连续侧只剩下一个门槛。</b>这不是“极限更简单”，而是“极限换了问题”——从“何时解锁所有模式”变成“在给定 <span class="s">β</span> 下解锁多少模式”（第 19 章的密度）。</p>
+
+<h3 id="secA-13">A.13　卷积—谱对偶（形式化）</h3>
+
+<p>这一节把第 19.12 节用的那个词写清楚。全文是标准数学，与第 16—19 章的谱分析同一等级（§1.5 的“换记号”，不是“换定理”）；本书只用循环图与环面两个版本，且<b>不新增编号定理</b>——下面几条以“事实”写，因为它们可在任何一本调和分析教材里查到，本书不据为己有。</p>
+
+<p><b>事实 1（循环图上的卷积）。</b>设 <span class="s">G=Z<sub>n</sub></span>，<span class="s">f,g:G→R</span>，定义</p>
+<div class="eq"><span class="body"><math display="block"><mo>(</mo><mi>f</mi><mo>∗</mo><mi>g</mi><mo>)</mo><mo>(</mo><mi>i</mi><mo>)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>j</mi><mo>∈</mo><mi>G</mi></mrow></munder><mi>f</mi><mo>(</mo><mi>j</mi><mo>)</mo><mi>g</mi><mo>(</mo><mi>i</mi><mo>−</mo><mi>j</mi><mo>)</mo></math></span></div>
+
+<p><b>事实 2（谱对角化）。</b>令 <span class="s">F<sub>k</sub>(h)=Σ<sub>j</sub>h(j)e<sup>−2πijk/n</sup></span>，<span class="s">k=0,…,n−1</span>。则</p>
+<div class="eq"><span class="body"><math display="block"><msub><mi>F</mi><mi>k</mi></msub><mo>(</mo><mi>f</mi><mo>∗</mo><mi>g</mi><mo>)</mo><mo>=</mo><msub><mi>F</mi><mi>k</mi></msub><mo>(</mo><mi>f</mi><mo>)</mo><mo>·</mo><msub><mi>F</mi><mi>k</mi></msub><mo>(</mo><mi>g</mi><mo>)</mo></math></span></div>
+<p>即：<b>卷积在频域就是逐点相乘。</b>这条是“卷积 = 平移不变算子”的准确说法；反过来，任何与平移交换的线性算子都能写成卷积。</p>
+
+<p><b>事实 3（与拉普拉斯交换；三个退化）。</b>循环图的拉普拉斯 <span class="s">L</span> 平移不变，故 <span class="s">L(f∗g)=(Lf)∗g=f∗(Lg)</span>，于是</p>
+<div class="eq"><span class="body"><math display="block"><msup><mi>e</mi><mrow><mo>−</mo><mi>t</mi><mi>L</mi></mrow></msup><mi>f</mi><mo>=</mo><msub><mi>G</mi><mi>t</mi></msub><mo>∗</mo><mi>f</mi></math></span></div>
+<p>其中 <span class="s">G<sub>t</sub></span> 是 <span class="s">e<sup>−tL</sup></span> 的第一列。取 <span class="s">g=δ</span> 得恒等；取 <span class="s">g=1<sub>S</sub></span>（区间指示函数）得滑动求和，其连续版就是滑动积分；取 <span class="s">g=G<sub>t</sub></span> 得热扩散。<b>求和、积分、扩散是同一个运算换核</b>，这句话的形式内容到此为止。</p>
+
+<p><b>事实 4（一般图上没有平移）。</b>上面三条都依赖平移不变。一般图（非 Cayley 图）没有平移，空间卷积无定义。可推广的是<b>谱卷积</b>：设 <span class="s">{(λ<sub>k</sub>,φ<sub>k</sub>)}</span> 是 <span class="s">L</span> 的正交特征系，<span class="s">F<sub>k</sub>=⟨f,φ<sub>k</sub>⟩</span>，<span class="s">G<sub>k</sub>=⟨g,φ<sub>k</sub>⟩</span>，则</p>
+<div class="eq"><span class="body"><math display="block"><mi>f</mi><msub><mo>∗</mo><mi>L</mi></msub><mi>g</mi><mo>=</mo><munder><mo>∑</mo><mi>k</mi></munder><msub><mi>F</mi><mi>k</mi></msub><msub><mi>G</mi><mi>k</mi></msub><msub><mi>φ</mi><mi>k</mi></msub></math></span></div>
+<p>它与空间卷积只在平移不变时一致。<b>这就是本书不做“卷积统一图论”的原因</b>：能统一的是谱侧，不是空间侧；§18.7 的“同谱不同图”也在这里挡了一下——谱相同的两个图，谱卷积相同，空间结构不同。</p>
+
+<p><b>事实 5（连续极限的接口）。</b>第 19.1—19.2 节的网格核在加密下收敛到热核：<span class="s">n<sup>2</sup>G<sub>t/n<sup>2</sup></sub>(x)→(4πt)<sup>−1</sup>e<sup>−|x|<sup>2</sup>/4t</sup></span>（标准结果；§19.2 的数值核对给的是同一件事的离散侧）。这一步把“图上的卷积”与“流形上的卷积”接上，也是第 19 章两次连续极限的第三种讲法。</p>
+
+<p><b>边界（为什么这不等于“用卷积重建微积分”）。</b>矩形核的连续写法就是积分式，离散写法就是黎曼和——<b>把积分叫作“窗口核卷积”，并没有绕开积分，只换了一个名字</b>。所以本节主张的只有一条：<b>在平移不变的一侧，求和、积分、扩散是同一个运算换核</b>。其余主张——用它取代分析课程、以离散格重写全部定理——不在本书的证据之内，属 C 级推测，本书不收（§22 的六种失败方式之一正是“换记号被当成换定理”）。</p>

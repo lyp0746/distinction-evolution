@@ -63,7 +63,7 @@ grid = lambda n: (n*n, [((i*n+j), (i+1)*n+j) for i in range(n-1) for j in range(
 for n in (10, 20, 40, 80):
     N, E = grid(n)
     print(n, round(R(lap(N, E)), 1), round(8/np.pi**2*n*n, 1))</pre>
-<p>输出与表 B.2 一致。这段代码是本书全部“硬核数字”的最小复现路径。</p>
+<p>输出与第 B.2 节的表一致。这段代码是本书全部“硬核数字”的最小复现路径。</p>
 
 <h3 id="secB-6">B.6　十九个图的谱与 R（实算）</h3>
 <p>下表全部由 <code>analysis/figures_rewrite.py</code> 的同一段代码算出，未手抄。最后一列是谱的不同取值个数，用来判断谱的“离散程度”：完全图只有一个非零值，网格与环面的取值个数随规模增长。</p>

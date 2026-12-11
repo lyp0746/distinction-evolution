@@ -181,6 +181,12 @@
 
 <p>证明只用了求导，因此它对任何有限谱成立——图、矩阵、超有限近似都行。数值核对：<span class="s">C<sub>10</sub></span> 的谱方差为 2，<span class="s">κ=1.000</span>；<span class="s">10×10</span> 网格方差 3.92，<span class="s">κ=0.980</span>（每边误差来自有限差分 <span class="s">10<sup>−3</sup></span>）。这条恒等式是全书中“用形式的一个数刻画全局”的最干净例子，也是唯一一条既能离散又能连续的。</p>
 
+<p>这一节的 <span class="s">Z(t)</span> 还有另一个名字，本书一直没写出来：它是<b>卷积</b>。对网格上的函数，卷积是把一个函数与一个核“翻转—平移—加权求和”；热核 <span class="s">e<sup>−tL</sup></span> 作用在 <span class="s">f</span> 上，就是 <span class="s">f</span> 与一个随时间变宽的高斯型核做卷积。这不是比喻：<span class="s">L</span> 是差分算子的自伴版本，<span class="s">e<sup>−tL</sup></span> 是它的算子半群，而在平移不变的情形下，半群只能写成卷积（形式化见附录 A.13）。</p>
+
+<p>卷积的用处是它把两侧接上：<b>空间侧是“滑动加权和”，谱侧是“逐点相乘”。</b>在 <span class="s">L</span> 的特征基下，卷积变成乘法——这就是图上的傅里叶。本节前面那三个量（<span class="s">κ</span>、Weyl 项、热核展开的系数）在这个读法下是同一件事的不同切面：它们量的都是同一个核在不同 <span class="s">t</span> 上的形状。</p>
+
+<p>第三个用处是退化。<b>δ 核给出恒等，矩形核给出滑动求和，高斯核给出热扩散</b>——求和、积分、扩散在这套语言里不是三种运算，是同一个运算换了核。（A：标准数学；把它读成“区分如何随时间扩散”，是本书的取法，B。它不构成“用卷积重建微积分”的主张，理由见 §22 与附录 A.13 的边界。）</p>
+
 <h3 id="sec19-13">19.13　同谱流形：连续侧的同构盲区</h3>
 
 <p>第 18.7 节给了图的反例：同谱不同构。连续侧有对应的现象：Sunada（1985）用群论构造出成对的<b>等谱但不等距</b>的紧流形——它们的 Laplace 谱完全相同（连重数都一样），但互不等距。这意味着“听见鼓的形状”（Kac, 1966）的答案是否定的：谱不能决定几何。</p>
@@ -197,7 +203,7 @@
 
 <h3 id="sec19-15">19.15　热核展开、谱 zeta 与 Kac 问题</h3>
 
-<p>连续侧的谱不由“一串数”给出，而由<b>计数函数与热核</b>给出。三件东西是等价的三种说法。</p>
+<p>连续侧的谱不由“一串数”给出，而由<b>计数函数与热核</b>给出。三件东西是等价的三种说法。第 19.12 节的卷积读法在这里最省力：下面每一项系数 <span class="s">A<sub>k</sub></span>，都是同一个核的矩（附录 A.13）。</p>
 
 <p><b>热核。</b><span class="s">K(t,x,x) ~ (4πt)<sup>−d/2</sup>Σ<sub>k≥0</sub>a<sub>k</sub>(x)t<sup>k</sup></span>，于是 <span class="s">Tr e<sup>tΔ</sup>=Σe<sup>−tμ<sub>k</sub></sup> ~ (4πt)<sup>−d/2</sup>Σ<sub>k</sub>A<sub>k</sub>t<sup>k</sup></span>，其中 <span class="s">A<sub>0</sub>=vol(M)</span>、<span class="s">A<sub>1</sub>=∫R/6</span>（<span class="s">R</span> 为数量曲率）。<b>Weyl 律就是 <span class="s">A<sub>0</sub></span> 项</b>：<span class="s">N(Λ)~vol·ω<sub>d</sub>(2π)<sup>−d</sup>Λ<sup>d/2</sup></span>。第 19.11 节的密度因此不是“另一个定理”，而是热核展开的最低阶。</p>
 
