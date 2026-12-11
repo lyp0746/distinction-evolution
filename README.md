@@ -2,7 +2,7 @@
 
 > 区分如何生成空间、形式与谱——七条定理、三十六个领域与一次连续极限
 >
-> **DOI**：10.5281/zenodo.24239205　·　概念 DOI：10.5281/zenodo.23345012　·　297 页 / 5 部分 / 24 章
+> **DOI**：10.5281/zenodo.24739556　·　概念 DOI：10.5281/zenodo.23345012　·　297 页 / 5 部分 / 24 章
 
 本书的贡献是一次归并。作者初稿把框架写成三个原语——区分、曲率、演化；进一步的分析把它们收敛为两个更基本的词：<b>区分</b>与<b>对称双线性形式（二次型）</b>。「曲率」是形式谱的一个侧写，「演化」是形式谱上的线性 ODE。归并之后，语言更简洁、也更一般：协方差、Hessian、图拉普拉斯、内积、黎曼度量都是同一个结构的实例，谱定理、变分原理、极化恒等式是它自带的三套工具。本书因此从“一个数学框架”转为<b>一套语言描述</b>：以“区分”为线索，把不同领域里重复出现的同一件事写成可描述、可对照的语言。全书唯一完全严格的部分是图拉普拉斯二次型的谱分析——两阶段相变定理，临界耦合由拉普拉斯谱决定，可证明、可计算、可复现；本书明确它是标准数学（换形式），不是新理论。它还报告两次“换形式”的推广：辛推广给出可计算的阻尼波动方程相变，酉推广新意有限。评价这套语言的标准与理论不同：不是“今天证了多少定理”，而是它是否被采用、是否压缩了记号、是否让跨领域迁移变得可读（第 26.4.1 节）。卷首《总纲　现实中不存在无限》把这套语言的地基写在最前面：无限只作为极限，不作为现实系统的属性；有限的分辨率预算，是 1/3 缺口与两阶段相变共同的起点。
 
@@ -15,10 +15,10 @@
 | 1 | 第一部分　把“统一”变成可检验的操作 | 5 |
 | 2 | 第二部分　语言：区分如何生成结构 | 5 |
 | 3 | 第三部分　形式：一个二次型如何承载五个领域 | 5 |
-| 4 | 第四部分　硬核：从图上可证的定理到连续极限 | 5 |
+| 4 | 第四部分　硬核：从图上可证的定理到连续极限 | 4 |
 | 5 | 第五部分　覆盖、迁移与检验 | 5 |
 
-全书 24 章、附录 A–F、32 幅图。每章八段：主提问 → 场景开篇 → 导论 → 机制 → 表/图 → 反例 → 本章小结 → 一句话带走。
+全书 24 章、附录 A、B、D、E、32 幅图。每章八段：主提问 → 场景开篇 → 导论 → 机制 → 表/图 → 反例 → 本章小结 → 一句话带走。
 每个部分有满栏插图扉页（`assets/svg/part-NN.svg`）、一段部分导语与一段部分小结。
 
 ## 本版（2026-11-04）
@@ -77,32 +77,13 @@
 <!-- viz-console -->
 ## 可视化阅读台 ｜ Reading console
 
-这一件配了两个**离线单文件**：双击就能开，断网可用，零外部依赖、零服务器、零 API 账单。
-Two offline single-file entries ship with this item. Double-click and it runs — no network, no server, no API bill.
+这一件配一个**离线单文件**：双击就能开，断网可用，零外部依赖、零服务器、零 API 账单。
+One offline single-file console ships with this item. Double-click and it runs — no network, no server, no API bill.
 
 | 入口 | 文件 | 体积 | 里面是什么 |
 |---|---|---|---|
-| 阅读页 | `assets/distinction-evolution-reader.html` | 2239 KB | 三档切换（**骨架**＝只留标题与高亮框／**阅读**＝正文全显、表与证据折叠／**全展**＝全部展开，可用 Ctrl+F 搜全书表格）＋ **24 张章末审问卡** |
-| 结构地图 | `assets/distinction-evolution-explorer.html` | 1608 KB | 章际引用的 3D 螺旋、部 × 部矩阵、附录原表台账（按表号/章/单元格搜索）、图件账（SVG 内联，不缺图） |
+| 工作台 | `assets/distinction-evolution-station.html` | 524 KB | 三合一：左轨**读**（章正文逐章切换，侧栏章目）｜**图**（部×章结构图，点节点跳章）；右轨**沙盘／裁决／问**（随当前章切换，窄屏为底部抽屉）。沙盘里的式子照抄正文，参数可当场复算。 |
 
-- **审问卡**四行全部原文摘录，一个字不增写：`带走`（一句话带走／本章小结末句）／`打脸条件`（表 F.1、附录登记簿、或「反例与边界」节首段）／`封顶`（本章标过的 A/B/C 等级，没有就不印）／`动手`（【动手试试】）。右上角一键复制，粘到自己的 AI 里当严苛伴读。
-  The audit card quotes four things verbatim — takeaway, falsification condition, evidence ceiling, hands-on prompt — and offers a one-click copy for your own AI, with the discipline written into the clipboard.
-- **两页互跳**：阅读页顶部「结构地图 →」，结构地图工具栏「正文阅读页 →」，螺旋上点第 N 章直接落到 `#chN`。
-- **已验证**：`375px` 窄屏与桌面均无横向溢出；0 个 JS 报错；三档切换 10–40 ms（纯 CSS class，不遍历 DOM）。
-- 本件规模：正文 **24 章**；审问卡 **24 张**。
-  Size: **24 chapters**, **24** audit cards.
-
-
-## 可视化阅读台 / Reading console
-
-`区分的语言` 每件都有两个入口，**离线单文件、断网可开、零外部依赖**：
-
-| 入口 | 文件 | 里面是什么 |
-|---|---|---|
-| 阅读页 | [`assets/distinction-evolution-reader.html`](assets/distinction-evolution-reader.html) | 三档切换（骨架／阅读／全展）＋ 每章末尾「审问卡」（带走／打脸条件／封顶／动手，四行全部原文摘录，可一键复制给自己的 AI 当严苛伴读） |
-| 结构地图 | [`assets/distinction-evolution-explorer.html`](assets/distinction-evolution-explorer.html) | 章际引用的 3D 螺旋、部 × 部矩阵、附录原表台账（可搜）、图件账 |
-
-两个页面顶部互跳；`375px` 窄屏与桌面都验过，0 外部请求。
-
-Every item ships two offline single-file entries: a **reading console** (three density levels + a per-chapter audit card quoting the text verbatim) and a **structure map** (chapter-citation spiral, part × part matrix, appendix ledgers). No server, no external requests — double-click and it runs.
-
+- 共享状态：当前章是唯一真值，沙盘、裁决、问三页都读它；参数名可在正文里点，点了右轨滑杆亮一下。
+- 一切内联（CSS、JS、SCSS 编译结果都在同一个文件里），不请求任何 CDN。
+- The sandbox reproduces the formulas of the text; every parameter is quoted, none invented.
