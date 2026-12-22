@@ -131,10 +131,10 @@ img.fig + .cap, svg.fig-svg + .cap { margin-top: 7px; }
   margin: 8px 0 3px; padding-bottom: 2px; border-bottom: 0.6px solid #cfcfcf; }
 
 /* ------------------------------ 公式（MathML，Axler 式） ------------------------------ */
-.eq { position: relative; text-align: center; margin: 1.05em 0 1.15em;
-      font-size: 10.8pt; break-inside: avoid; page-break-inside: avoid; }
-.eq .body { display: inline-block; max-width: 90%; text-align: center; line-height: 1.9; }
-.eq .num { position: absolute; right: 0; bottom: .12em; color: #333; font-size: 9.5pt;
+.eq { display: flex; align-items: baseline; justify-content: center;
+      margin: 12px 0; font-size: 10.8pt; break-inside: avoid; page-break-inside: avoid; }
+.eq .body { flex: 0 1 auto; }
+.eq .num { flex: 0 0 auto; margin-left: auto; color: #333; font-size: 9.5pt;
            font-family: "Times New Roman", "SimSun", serif; }
 math { font-family: "Cambria Math", "Latin Modern Math", "STIX Two Math", "Times New Roman", SimSun, serif; }
 math[display="block"] { margin: 0; }

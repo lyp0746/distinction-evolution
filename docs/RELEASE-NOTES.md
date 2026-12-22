@@ -1,9 +1,17 @@
 # 修订说明（RELEASE-NOTES）
 
+## 本轮改动（2026-12-23）
+
+- **封面重置**：垂直线＋分格刻度＋谱线（划一刀 → 谱）。
+- **`.eq` 版式换新版书 flex**：此前 MathML 展示式撑出版心，Chrome 打印整册缩到 0.935（封面四周露白边）；式 (19.1) 拆两行。
+- **前置表号连续化**（表 0.1 / 表 0.2）；目录题名与正文对齐（前言、本系列（十本书）、19.10 节题、第 18 章章题）。
+- **页数**：297 → **314** 页 A4；B5 **409** 页。
+
+
 ## 本版内容
 
 - **5 部分、24 章、4 个附录（A、B、D、E）**。
-- **297 页**（A4 印刷版）；**297 页**（B5 电子阅读版）。
+- **314 页**（A4 印刷版）；**409 页**（B5 电子阅读版）。
 - 32 幅矢量插图；33 张表；正文约 8.6 万字（85,707 汉字），附录 0.76 万字。
 - 六种格式：`distinction-evolution-print.pdf`、`distinction-evolution-ereader.pdf`、`distinction-evolution.epub`、`distinction-evolution.html`、`distinction-evolution.md`、`distinction-evolution-markdown/`（含 zip）。
 

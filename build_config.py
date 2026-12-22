@@ -6,7 +6,7 @@ ROOT_NAME = 'distinction-evolution'
 FRONT = [
     ('总纲\u3000现实中不存在无限', 'front_finitude.html', 'finitude'),
     ('先读这一页\u3000五个可复算的事实', 'front_hardcore.html', 'hardcore'),
-    ('前言\u3000为什么把“统一”降级为“可检验的操作”', 'front_preface.html', 'preface'),
+    ('前言\u3000把“统一”变成可检验的操作', 'front_preface.html', 'preface'),
     ('十分钟读懂本书', 'front_quickstart.html', 'quickstart'),
     ('阅读合约\u3000本书向你承诺什么，又不承诺什么', 'front_theorymap.html', 'theorymap'),
     ('术语、记号与断言分级速查', 'front_terms.html', 'terms'),
@@ -14,7 +14,7 @@ FRONT = [
 
 BACK = [
     ('结语\u3000一份开放的邀请', 'back_epilogue.html', 'apxe'),
-    ('本系列（九本书）', 'back_popular_guide.html', 'apxp'),
+    ('本系列（十本书）', 'back_popular_guide.html', 'apxp'),
     ('参考文献', 'back_references.html', 'apxr'),
     ('术语表', 'back_glossary.html', 'apxg'),
     ('附录 A\u3000形式化与证明', 'appendix_a.html', 'apxA'),
