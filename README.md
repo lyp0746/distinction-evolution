@@ -57,7 +57,7 @@
 区分的语言：区分如何生成空间、形式与谱。李毅芃，2026。10.5281/zenodo.23930312
 ```
 
-## 系列（九本书）
+## 系列（十本书）
 
 | 书 | 仓库 |
 |---|---|
@@ -69,15 +69,15 @@
 | 涌现的临界 | [emergence-critical](https://github.com/lyp0746/emergence-critical) |
 | 心灵的分岔 | [mind-forks](https://github.com/lyp0746/mind-forks) |
 | 热点的账单 | [hotspot-bills](https://github.com/lyp0746/hotspot-bills) |
+| 注意力的主权 | [attention-sovereignty](https://github.com/lyp0746/attention-sovereignty) |
 
-十四篇工作论文与全部条目的 DOI 见 [series-workspace](https://github.com/lyp0746/series-workspace)。
+十五篇工作论文与全部条目的 DOI 见 [series-workspace](https://github.com/lyp0746/series-workspace)。
 
 ## 许可
 
 正文与图件 CC BY 4.0；脚本 MIT。
 
-<!-- viz-console -->
-## 可视化阅读台 ｜ Reading console
+## 可视化工作台 ｜ Workbench
 
 这一件配一个**离线单文件**：双击就能开，断网可用，零外部依赖、零服务器、零 API 账单。
 One offline single-file console ships with this item. Double-click and it runs — no network, no server, no API bill.
