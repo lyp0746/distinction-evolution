@@ -249,6 +249,81 @@ for fn in ALL_SRC:
             dup_hits.append({"file": fn, "heading": label, "count": n})
 R["A12_duplicate_headings"] = dup_hits
 
+# ---------------------------------------------------------------- A13 工作痕迹
+# 正文与附录里残留的写作过程语会把读者指向无法核对的内部索引（「提问 47」查不到
+# 是什么），或暴露取数动作与生产轮次（「用户导出」）。这类痕迹此前只在人工复读时
+# 被发现，故并入自动检查。只查无歧义的模式：结构装置（「本章主提问」「六个提问」）
+# 与已定义的证据状态（「素材转述」「待核读」）不进模式表，避免把正常术语报成痕迹。
+TRACE = [
+    ("访谈轮次编号", r"提问\s?[0-9]{1,2}(?![0-9])"),
+    ("取数动作", r"用户导出|用户整理|用户下载"),
+]
+trace_hits = []
+for _tf in sorted(os.listdir(CONTENT)):
+    if not _tf.endswith(".html"):
+        continue
+    with open(os.path.join(CONTENT, _tf), encoding="utf-8") as _fh:
+        _tt = html.unescape(re.sub(r"<[^>]+>", "", _fh.read()))
+    for _lab, _pat in TRACE:
+        for _mm in re.finditer(_pat, _tt):
+            trace_hits.append({"file": _tf, "issue": _lab,
+                               "text": _tt[max(0, _mm.start() - 18):_mm.start() + 22].replace("\n", " ")})
+R["A13_traces"] = {"patterns": [x[0] for x in TRACE], "total": len(trace_hits),
+                   "by_label": {k: sum(1 for h in trace_hits if h["issue"] == k)
+                                for k in [x[0] for x in TRACE]},
+                   "hits": trace_hits}
+
+# ---------------------------------------------------------------- A5 延伸 docs 附录引用
+# docs/*.md 不在上面 CHAPTERS 的扫描范围内，悬空的附录引用会长期漏检；此块以
+# source/appendix_*.html 的实际结构为准，校验 docs 里「附录 X」「附录 X.N」
+# 「表 X.N」「图 X.N」四种指向。系列约定字母是语义槽、允许留空不建，故同一行
+# 写明「留空／不建」的字母提及不算悬空。
+APPX = sorted(f for f in os.listdir(CONTENT)
+              if f.startswith("appendix_") and f.endswith(".html"))
+APPX_LETTERS, APPX_SECS, APPX_TABS, APPX_FIGS = set(), set(), set(), set()
+for f in APPX:
+    with open(os.path.join(CONTENT, f), encoding="utf-8") as fh:
+        s = fh.read()
+    APPX_LETTERS.add(f[len("appendix_"):-len(".html")].upper())
+    for h in re.findall(r"<h3[^>]*>(.*?)</h3>", s, re.S):
+        m = re.match(r"([A-Z])\s*\.\s*(\d+)", strip_tags(h).strip())
+        if m:
+            APPX_SECS.add("%s.%s" % (m.group(1), m.group(2)))
+    APPX_TABS |= set(re.findall(r'<caption[^>]*><b>表\s*([A-Z]\.\d+)', s))
+    APPX_FIGS |= set(re.findall(r'<b>图\s*([A-Z]\.\d+)', s))
+EMPTY_MARK = ("留空", "不建", "未建")
+DOCS_DIR = os.path.join(BOOK, "docs")
+DOC_FILES = sorted(os.listdir(DOCS_DIR)) if os.path.isdir(DOCS_DIR) else []
+docs_bad = []
+for f in DOC_FILES:
+    if not f.endswith(".md"):
+        continue
+    with open(os.path.join(DOCS_DIR, f), encoding="utf-8") as fh:
+        doc_lines = fh.read().split("\n")
+    for i, ln in enumerate(doc_lines, 1):
+        for m in re.finditer(r"附录\s*([A-Z])(?!\w)", ln):
+            if m.group(1) in APPX_LETTERS or any(k in ln for k in EMPTY_MARK):
+                continue
+            docs_bad.append({"file": f, "line": i, "issue": "附录字母不存在 " + m.group(1),
+                             "text": ln.strip()[:80]})
+        for m in re.finditer(r"附录\s*([A-Z])\.(\d+)", ln):
+            k = "%s.%s" % (m.group(1), m.group(2))
+            if m.group(1) in APPX_LETTERS and k not in APPX_SECS:
+                docs_bad.append({"file": f, "line": i, "issue": "附录子节不存在 " + k,
+                                 "text": ln.strip()[:80]})
+        for pat, valid, vletters, label in ((r"表\s*([A-Z])\.(\d+)", APPX_TABS,
+                                            {x.split(".")[0] for x in APPX_TABS}, "附录表号不存在"),
+                                           (r"图\s*([A-Z])\.(\d+)", APPX_FIGS,
+                                            {x.split(".")[0] for x in APPX_FIGS}, "附录图号不存在")):
+            for m in re.finditer(pat, ln):
+                k = "%s.%s" % (m.group(1), m.group(2))
+                if m.group(1) in vletters and k not in valid:
+                    docs_bad.append({"file": f, "line": i, "issue": label + " " + k,
+                                     "text": ln.strip()[:80]})
+R["A5_docs_appendix"] = {"appendix_files": APPX, "letters": sorted(APPX_LETTERS),
+                         "sections": sorted(APPX_SECS), "tables": len(APPX_TABS),
+                         "figures": len(APPX_FIGS), "bad": docs_bad}
+
 os.makedirs(OUT, exist_ok=True)
 with open(os.path.join(OUT, "audit.json"), "w", encoding="utf-8") as f:
     json.dump(R, f, ensure_ascii=False, indent=2)
@@ -325,6 +400,13 @@ L.append(f"检出 {len(R['A11_fatalism'])} 处。")
 for d in R["A11_fatalism"][:20]:
     L.append(f"- `{d['chapter']}`：{d['snippet']}")
 
+L.append("\n## 表 A5-1　docs 附录引用（A5 延伸）\n")
+L.append(f"- 附录文件：{', '.join(R['A5_docs_appendix']['appendix_files']) or '无'}；字母 {', '.join(R['A5_docs_appendix']['letters']) or '无'}")
+L.append(f"- 已核结构：子节 {len(R['A5_docs_appendix']['sections'])} 个、表 {R['A5_docs_appendix']['tables']} 个、图 {R['A5_docs_appendix']['figures']} 个")
+L.append(f"- docs 中悬空的附录引用：{len(R['A5_docs_appendix']['bad'])} 处")
+for d in R["A5_docs_appendix"]["bad"]:
+    L.append(f"  - `{d['file']}` L{d['line']} {d['issue']}：{d['text']}")
+
 with open(os.path.join(BOOK, "校对清单.md"), "w", encoding="utf-8") as f:
     f.write("\n".join(L))
 
@@ -344,4 +426,6 @@ print("内部／调试字串：", R["A9_debug_strings"])
 print("版本字样（应为空）：", R["A10_version_labels"])
 print("宿命词（应仅为定理/交易）：", len(R["A11_fatalism"]), "处")
 print("重复标题（应为空）：", R["A12_duplicate_headings"])
+print("docs 悬空附录引用：", R["A5_docs_appendix"]["bad"] or "无")
+print("工作痕迹：", R["A13_traces"]["total"], "处", R["A13_traces"]["by_label"])
 print("wrote 校对清单.md")

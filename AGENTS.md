@@ -25,9 +25,9 @@ GIT="/mnt/d/Git/cmd/git.exe"
 "$PY" analysis/graph_phase_transition.py  # 第四部分数值（协议 V1）
 "$PY" analysis/pca_fields.py         # 编码矩阵 PCA
 "$PY" analysis/monte_carlo_sensitivity.py # 阈值假说敏感性
-"$PY" analysis/llm_activation_probe.py # 附录 I.1 激活探针（合成 MLP）
-"$PY" analysis/orbifold_gap.py       # 附录 I.2 轨形缺口
-"$PY" analysis/encoding_preservation.py # 附录 I.3 / 表 B.5 编码保结构（15 个对象）
+"$PY" analysis/llm_activation_probe.py # 激活探针（合成 MLP）
+"$PY" analysis/orbifold_gap.py       # 轨形缺口
+"$PY" analysis/encoding_preservation.py # 编码保结构（15 个对象；阈值与分级定义见附录 B）
 "$PY" analysis/independent_features.py  # O17 独立特征复核（削弱猜想 D2）
 "$PY" analysis/axiom_consistency.py    # 第 14.6.1 六公理自洽核算
 "$PY" analysis/axiom_independence.py   # 表 14.6 公理独立性预检
@@ -37,9 +37,9 @@ GIT="/mnt/d/Git/cmd/git.exe"
 "$PY" analysis/forbidden_combinations.py # 第 23.5.2 禁戒可达性探测
 "$PY" analysis/boundary_probe.py       # 表 22.8 边界探测（支持 O16）
 "$PY" analysis/reclassify.py           # 表 23.6 从六元组重导分类
-"$PY" analysis/weighted_directed_transition.py # 附录 J 加权/有向相变
-"$PY" analysis/discrete_curvature.py # 附录 J 离散分离曲率
-"$PY" analysis/higher_dim_gap.py     # 附录 J 高维缺口（证伪 G4）
+"$PY" analysis/weighted_directed_transition.py # 加权/有向相变
+"$PY" analysis/discrete_curvature.py # 离散分离曲率
+"$PY" analysis/higher_dim_gap.py     # 高维缺口（证伪 G4）
 "$PY" analysis/kappa_type_mismatch.py # 第 12/20 章类型诊断：三个 κ 不是同一个量
 "$PY" analysis/isotypic_selection.py  # 第 16.9.1 等型模式选择 / 反转良性问题
 "$PY" analysis/product_types.py       # 第 20.2.2 笛卡尔积乘积行为（G10–G14）
